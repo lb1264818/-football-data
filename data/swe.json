@@ -1,7 +1,7 @@
 {
  "league": "瑞超",
  "season": "2026",
- "ft": 233,
+ "ft": 234,
  "teams": {
   "Degerfors": {
    "home_n": 14,
@@ -1719,15 +1719,15 @@
    "home_n": 1,
    "home_gf": 0.0,
    "home_ga": 2.0,
-   "away_n": 0,
-   "away_gf": null,
-   "away_ga": null,
+   "away_n": 1,
+   "away_gf": 1.0,
+   "away_ga": 4.0,
    "home_gf_x": 0.0,
    "home_ga_x": 2.0,
    "away_gf_x": null,
    "away_ga_x": null,
-   "total_n": 1,
-   "form6": "L",
+   "total_n": 2,
+   "form6": "LL",
    "form6_pts": 0,
    "recent": [
     {
@@ -1738,13 +1738,22 @@
      "gf": 0,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-11-28",
+     "r": "0",
+     "side": "A",
+     "opp": "Varberg",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
     }
    ]
   },
   "Varberg": {
-   "home_n": 0,
-   "home_gf": null,
-   "home_ga": null,
+   "home_n": 1,
+   "home_gf": 4.0,
+   "home_ga": 1.0,
    "away_n": 1,
    "away_gf": 2.0,
    "away_ga": 0.0,
@@ -1752,9 +1761,9 @@
    "home_ga_x": null,
    "away_gf_x": 2.0,
    "away_ga_x": 0.0,
-   "total_n": 1,
-   "form6": "W",
-   "form6_pts": 3,
+   "total_n": 2,
+   "form6": "WW",
+   "form6_pts": 6,
    "recent": [
     {
      "d": "2026-11-21",
@@ -1763,6 +1772,15 @@
      "opp": "Östersund",
      "gf": 2,
      "ga": 0,
+     "res": "W"
+    },
+    {
+     "d": "2026-11-28",
+     "r": "0",
+     "side": "H",
+     "opp": "Östersund",
+     "gf": 4,
+     "ga": 1,
      "res": "W"
     }
    ]
