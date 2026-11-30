@@ -1,19 +1,19 @@
 {
  "league": "美职",
  "season": "2026",
- "ft": 527,
+ "ft": 528,
  "teams": {
   "St. Louis City SC": {
    "home_n": 18,
    "home_gf": 2.17,
    "home_ga": 1.39,
    "away_n": 18,
-   "away_gf": 1.28,
-   "away_ga": 1.44,
+   "away_gf": 1.33,
+   "away_ga": 1.61,
    "home_gf_x": 1.81,
    "home_ga_x": 1.31,
-   "away_gf_x": 1.29,
-   "away_ga_x": 1.29,
+   "away_gf_x": 1.38,
+   "away_ga_x": 1.31,
    "total_n": 36,
    "form6": "LLLWWL",
    "form6_pts": 6,
@@ -104,8 +104,8 @@
      "r": "16",
      "side": "A",
      "opp": "Los Angeles FC",
-     "gf": 0,
-     "ga": 1,
+     "gf": 1,
+     "ga": 4,
      "res": "L"
     }
    ]
@@ -1291,26 +1291,17 @@
    "home_n": 18,
    "home_gf": 1.94,
    "home_ga": 1.28,
-   "away_n": 17,
-   "away_gf": 1.76,
-   "away_ga": 1.65,
+   "away_n": 18,
+   "away_gf": 1.78,
+   "away_ga": 1.67,
    "home_gf_x": 1.69,
    "home_ga_x": 1.06,
-   "away_gf_x": 1.57,
-   "away_ga_x": 1.43,
-   "total_n": 35,
-   "form6": "DWLDWW",
+   "away_gf_x": 1.6,
+   "away_ga_x": 1.47,
+   "total_n": 36,
+   "form6": "WLDWWD",
    "form6_pts": 11,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "26",
-     "side": "H",
-     "opp": "Austin FC",
-     "gf": 0,
-     "ga": 0,
-     "res": "D"
-    },
     {
      "d": "2026-09-27",
      "r": "27",
@@ -1391,6 +1382,15 @@
      "gf": 3,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-11-29",
+     "r": "16",
+     "side": "A",
+     "opp": "Portland Timbers",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
     }
    ]
   },
@@ -1931,13 +1931,13 @@
   },
   "Los Angeles FC": {
    "home_n": 18,
-   "home_gf": 1.83,
-   "home_ga": 1.0,
+   "home_gf": 2.0,
+   "home_ga": 1.06,
    "away_n": 18,
    "away_gf": 1.22,
    "away_ga": 1.39,
-   "home_gf_x": 1.5,
-   "home_ga_x": 0.71,
+   "home_gf_x": 1.54,
+   "home_ga_x": 0.77,
    "away_gf_x": 1.22,
    "away_ga_x": 1.39,
    "total_n": 36,
@@ -2030,8 +2030,8 @@
      "r": "16",
      "side": "H",
      "opp": "St. Louis City SC",
-     "gf": 1,
-     "ga": 0,
+     "gf": 4,
+     "ga": 1,
      "res": "W"
     }
    ]
@@ -2144,29 +2144,20 @@
    ]
   },
   "Portland Timbers": {
-   "home_n": 17,
-   "home_gf": 2.18,
-   "home_ga": 1.65,
+   "home_n": 18,
+   "home_gf": 2.17,
+   "home_ga": 1.67,
    "away_n": 18,
    "away_gf": 1.39,
    "away_ga": 2.0,
-   "home_gf_x": 1.79,
-   "home_ga_x": 1.43,
+   "home_gf_x": 1.8,
+   "home_ga_x": 1.47,
    "away_gf_x": 1.18,
    "away_ga_x": 2.06,
-   "total_n": 35,
-   "form6": "DWWWWL",
+   "total_n": 36,
+   "form6": "WWWWLD",
    "form6_pts": 13,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "26",
-     "side": "H",
-     "opp": "Atlanta United",
-     "gf": 0,
-     "ga": 1,
-     "res": "L"
-    },
     {
      "d": "2026-09-27",
      "r": "27",
@@ -2247,6 +2238,15 @@
      "gf": 0,
      "ga": 3,
      "res": "L"
+    },
+    {
+     "d": "2026-11-29",
+     "r": "16",
+     "side": "H",
+     "opp": "FC Dallas",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
     }
    ]
   },
