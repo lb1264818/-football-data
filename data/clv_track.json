@@ -1,32 +1,32 @@
 {
- "fetched": "2026-11-30 02:12 UTC",
+ "fetched": "2026-12-01 03:04 UTC",
  "since": "2026-11-23",
- "today": "2026-11-30",
- "data_last_date": "2026-11-25",
+ "today": "2026-12-01",
+ "data_last_date": "2026-11-29",
  "rule": {
   "market": "ou2.5",
   "sig": 0.06,
   "desc": "bet only when total-goals T moves >=0.06 toward one side, follow the move"
  },
  "all": {
-  "n": 853,
-  "hit": 0.5662,
-  "units": 45.41,
-  "roi": 0.0532,
-  "z_roi": 1.58,
+  "n": 910,
+  "hit": 0.5626,
+  "units": 46.69,
+  "roi": 0.0513,
+  "z_roi": 1.57,
   "clv_mean": 1.96,
-  "clv_pos": 0.5627,
-  "z_clv": 11.99
+  "clv_pos": 0.5637,
+  "z_clv": 12.43
  },
  "live": {
-  "n": 14,
-  "hit": 0.5714,
-  "units": 0.84,
-  "roi": 0.06,
-  "z_roi": 0.23,
-  "clv_mean": 0.35,
-  "clv_pos": 0.4286,
-  "z_clv": 0.6
+  "n": 71,
+  "hit": 0.5211,
+  "units": 2.12,
+  "roi": 0.0299,
+  "z_roi": 0.24,
+  "clv_mean": 1.71,
+  "clv_pos": 0.5493,
+  "z_clv": 3.27
  },
  "hist": {
   "n": 839,
@@ -39,24 +39,24 @@
   "z_clv": 11.99
  },
  "trade": {
-  "n": 401,
-  "hit": 0.616,
-  "units": 47.97,
-  "roi": 0.1196,
-  "z_roi": 2.55,
-  "clv_mean": 5.02,
-  "clv_pos": 0.9002,
-  "z_clv": 19.09
+  "n": 425,
+  "hit": 0.6141,
+  "units": 52.33,
+  "roi": 0.1231,
+  "z_roi": 2.68,
+  "clv_mean": 5.05,
+  "clv_pos": 0.9035,
+  "z_clv": 19.7
  },
  "watch": {
-  "n": 452,
-  "hit": 0.5221,
-  "units": -2.56,
-  "roi": -0.0057,
-  "z_roi": -0.12,
-  "clv_mean": -0.77,
-  "clv_pos": 0.2633,
-  "z_clv": -10.4
+  "n": 485,
+  "hit": 0.5175,
+  "units": -5.64,
+  "roi": -0.0116,
+  "z_roi": -0.25,
+  "clv_mean": -0.74,
+  "clv_pos": 0.266,
+  "z_clv": -10.43
  },
  "thresholds": {
   "watch_min": 0.06,
@@ -65,78 +65,78 @@
  "by_band": [
   {
    "band": "0.06~0.10",
-   "n": 286,
-   "hit": 0.5035,
-   "units": -11.84,
-   "roi": -0.0414,
-   "z_roi": -0.69,
-   "clv_mean": -1.42,
-   "clv_pos": 0.049,
-   "z_clv": -23.87
+   "n": 302,
+   "hit": 0.5033,
+   "units": -11.81,
+   "roi": -0.0391,
+   "z_roi": -0.67,
+   "clv_mean": -1.43,
+   "clv_pos": 0.0464,
+   "z_clv": -24.74
   },
   {
    "band": "0.10~0.15",
-   "n": 166,
-   "hit": 0.5542,
-   "units": 9.28,
-   "roi": 0.0559,
-   "z_roi": 0.7,
-   "clv_mean": 0.36,
-   "clv_pos": 0.6325,
-   "z_clv": 2.7
+   "n": 183,
+   "hit": 0.541,
+   "units": 6.17,
+   "roi": 0.0337,
+   "z_roi": 0.44,
+   "clv_mean": 0.39,
+   "clv_pos": 0.6284,
+   "z_clv": 3.15
   },
   {
    "band": "0.15~9.99",
-   "n": 401,
-   "hit": 0.616,
-   "units": 47.97,
-   "roi": 0.1196,
-   "z_roi": 2.55,
-   "clv_mean": 5.02,
-   "clv_pos": 0.9002,
-   "z_clv": 19.09
+   "n": 425,
+   "hit": 0.6141,
+   "units": 52.33,
+   "roi": 0.1231,
+   "z_roi": 2.68,
+   "clv_mean": 5.05,
+   "clv_pos": 0.9035,
+   "z_clv": 19.7
   }
  ],
  "by_league": {
   "EPL": {
-   "n": 77,
-   "hit": 0.5455,
-   "units": 7.01,
-   "roi": 0.091,
-   "z_roi": 0.75,
-   "clv_mean": 2.2,
-   "clv_pos": 0.5844,
-   "z_clv": 4.21
+   "n": 83,
+   "hit": 0.5301,
+   "units": 4.65,
+   "roi": 0.056,
+   "z_roi": 0.48,
+   "clv_mean": 2.17,
+   "clv_pos": 0.5904,
+   "z_clv": 4.41
   },
   "ITA": {
-   "n": 90,
-   "hit": 0.5556,
-   "units": 1.55,
-   "roi": 0.0172,
-   "z_roi": 0.17,
-   "clv_mean": 2.77,
-   "clv_pos": 0.7222,
-   "z_clv": 6.28
+   "n": 97,
+   "hit": 0.5773,
+   "units": 5.64,
+   "roi": 0.0581,
+   "z_roi": 0.61,
+   "clv_mean": 2.66,
+   "clv_pos": 0.7216,
+   "z_clv": 6.42
   },
   "ESP": {
-   "n": 99,
-   "hit": 0.5152,
-   "units": -7.84,
-   "roi": -0.0792,
-   "z_roi": -0.82,
-   "clv_mean": 2.1,
-   "clv_pos": 0.5455,
-   "z_clv": 4.92
+   "n": 107,
+   "hit": 0.4953,
+   "units": -12.74,
+   "roi": -0.1191,
+   "z_roi": -1.29,
+   "clv_mean": 2.09,
+   "clv_pos": 0.5514,
+   "z_clv": 5.16
   },
   "FRA1": {
-   "n": 77,
-   "hit": 0.6364,
-   "units": 17.48,
-   "roi": 0.227,
-   "z_roi": 2.05,
-   "clv_mean": 3.33,
-   "clv_pos": 0.6364,
-   "z_clv": 5.21
+   "n": 83,
+   "hit": 0.6506,
+   "units": 22.09,
+   "roi": 0.2661,
+   "z_roi": 2.49,
+   "clv_mean": 3.31,
+   "clv_pos": 0.6386,
+   "z_clv": 5.51
   },
   "FRA2": {
    "n": 49,
@@ -149,64 +149,64 @@
    "z_clv": 0.2
   },
   "GER1": {
-   "n": 65,
-   "hit": 0.6308,
-   "units": 9.85,
-   "roi": 0.1515,
-   "z_roi": 1.16,
-   "clv_mean": 1.17,
-   "clv_pos": 0.4769,
-   "z_clv": 2.41
+   "n": 72,
+   "hit": 0.6389,
+   "units": 12.46,
+   "roi": 0.1731,
+   "z_roi": 1.38,
+   "clv_mean": 1.64,
+   "clv_pos": 0.4722,
+   "z_clv": 2.74
   },
   "GER2": {
-   "n": 66,
-   "hit": 0.5758,
-   "units": 3.51,
-   "roi": 0.0532,
-   "z_roi": 0.44,
-   "clv_mean": 0.68,
-   "clv_pos": 0.4848,
-   "z_clv": 1.45
+   "n": 71,
+   "hit": 0.5775,
+   "units": 5.49,
+   "roi": 0.0773,
+   "z_roi": 0.65,
+   "clv_mean": 0.73,
+   "clv_pos": 0.493,
+   "z_clv": 1.64
   },
   "NED": {
-   "n": 76,
-   "hit": 0.5658,
-   "units": -0.12,
-   "roi": -0.0016,
-   "z_roi": -0.01,
-   "clv_mean": 3.31,
-   "clv_pos": 0.6316,
-   "z_clv": 3.23
+   "n": 81,
+   "hit": 0.5432,
+   "units": -2.42,
+   "roi": -0.0299,
+   "z_roi": -0.26,
+   "clv_mean": 3.14,
+   "clv_pos": 0.642,
+   "z_clv": 3.24
   },
   "ENG2": {
-   "n": 136,
-   "hit": 0.5588,
-   "units": 9.58,
-   "roi": 0.0704,
-   "z_roi": 0.84,
+   "n": 142,
+   "hit": 0.5493,
+   "units": 7.96,
+   "roi": 0.0561,
+   "z_roi": 0.68,
    "clv_mean": 1.47,
-   "clv_pos": 0.5147,
-   "z_clv": 5.17
+   "clv_pos": 0.507,
+   "z_clv": 5.27
   },
   "POR": {
-   "n": 65,
-   "hit": 0.5538,
-   "units": -0.92,
-   "roi": -0.0142,
-   "z_roi": -0.12,
-   "clv_mean": 1.99,
-   "clv_pos": 0.6462,
-   "z_clv": 4.14
+   "n": 68,
+   "hit": 0.5441,
+   "units": -1.62,
+   "roi": -0.0238,
+   "z_roi": -0.21,
+   "clv_mean": 1.88,
+   "clv_pos": 0.6324,
+   "z_clv": 4.05
   },
   "SCO": {
-   "n": 53,
-   "hit": 0.566,
-   "units": 3.16,
-   "roi": 0.0596,
-   "z_roi": 0.44,
-   "clv_mean": 1.52,
-   "clv_pos": 0.4906,
-   "z_clv": 3.02
+   "n": 57,
+   "hit": 0.5614,
+   "units": 3.03,
+   "roi": 0.0532,
+   "z_roi": 0.41,
+   "clv_mean": 1.47,
+   "clv_pos": 0.4912,
+   "z_clv": 3.1
   }
  },
  "today_signals": [],
@@ -214,10 +214,10 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "214",
+  "remaining": "489",
   "n_sig": 0,
   "signals": [],
-  "snap_n": 161,
+  "snap_n": 158,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"
