@@ -1,6 +1,6 @@
 {
  "since": "2026-11-23",
- "updated": "2026-12-01 03:04 UTC",
+ "updated": "2026-12-02 03:11 UTC",
  "entries": {
   "EPL|2026-08-22|Hull|Man United": {
    "lg": "EPL",
@@ -20021,6 +20021,94 @@
    "won": false,
    "units": -1.0,
    "clv_pct": -0.53
+  },
+  "ITA|2026-11-30|Lecce|Atalanta": {
+   "lg": "ITA",
+   "d": "2026-11-30",
+   "h": "Lecce",
+   "a": "Atalanta",
+   "dT": 0.3351,
+   "pick": "OVER",
+   "odds": 1.62,
+   "fair_close": 0.6563245823389022,
+   "closing_line": 3.38,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-02",
+   "ft": [
+    1,
+    2
+   ],
+   "tot": 3,
+   "won": true,
+   "units": 0.62,
+   "clv_pct": 6.32
+  },
+  "ITA|2026-11-30|Cagliari|Milan": {
+   "lg": "ITA",
+   "d": "2026-11-30",
+   "h": "Cagliari",
+   "a": "Milan",
+   "dT": 0.1082,
+   "pick": "OVER",
+   "odds": 1.91,
+   "fair_close": 0.5263157894736842,
+   "closing_line": 2.782,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-02",
+   "ft": [
+    0,
+    1
+   ],
+   "tot": 1,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": 0.53
+  },
+  "ESP|2026-11-30|Espanol|Getafe": {
+   "lg": "ESP",
+   "d": "2026-11-30",
+   "h": "Espanol",
+   "a": "Getafe",
+   "dT": 0.0667,
+   "pick": "OVER",
+   "odds": 2.5,
+   "fair_close": 0.39746835443037976,
+   "closing_line": 2.276,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-02",
+   "ft": [
+    0,
+    0
+   ],
+   "tot": 0,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": -0.63
+  },
+  "POR|2026-11-30|Benfica|Famalicao": {
+   "lg": "POR",
+   "d": "2026-11-30",
+   "h": "Benfica",
+   "a": "Famalicao",
+   "dT": 0.108,
+   "pick": "OVER",
+   "odds": 1.44,
+   "fair_close": 0.6728971962616822,
+   "closing_line": 3.466,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-02",
+   "ft": [
+    4,
+    0
+   ],
+   "tot": 4,
+   "won": true,
+   "units": 0.44,
+   "clv_pct": -3.1
   }
  }
 }

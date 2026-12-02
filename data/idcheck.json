@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01 03:04 UTC",
+ "fetched": "2026-12-02 03:11 UTC",
  "ts": {
   "日职": {
    "found": true,
@@ -175,22 +175,22 @@
    "kind": "new",
    "ou": false,
    "x12": true,
-   "rows": 4680,
-   "last": "25/11/2026"
+   "rows": 4690,
+   "last": "29/11/2026"
   },
   "NOR": {
    "kind": "new",
    "ou": false,
    "x12": true,
-   "rows": 3598,
-   "last": "22/11/2026"
+   "rows": 3606,
+   "last": "30/11/2026"
   },
   "KOR": {
    "kind": "new",
    "ou": false,
    "x12": true,
-   "rows": 3598,
-   "last": "22/11/2026"
+   "rows": 3606,
+   "last": "30/11/2026"
   },
   "D2": {
    "kind": "main",
@@ -224,8 +224,8 @@
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 105,
-   "last": "Porto"
+   "rows": 107,
+   "last": "Casa Pia"
   },
   "SC0": {
    "kind": "main",

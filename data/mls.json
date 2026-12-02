@@ -22,7 +22,7 @@
      "d": "2026-09-30",
      "r": "27",
      "side": "A",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 3,
      "ga": 0,
      "res": "W"
@@ -424,7 +424,7 @@
      "d": "2026-11-07",
      "r": "34",
      "side": "A",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 0,
      "ga": 3,
      "res": "L"
@@ -477,7 +477,7 @@
      "d": "2026-10-14",
      "r": "29",
      "side": "H",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 2,
      "ga": 1,
      "res": "W"
@@ -752,7 +752,7 @@
     }
    ]
   },
-  "New York Red Bulls": {
+  "Red Bull New York": {
    "home_n": 17,
    "home_gf": 1.59,
    "home_ga": 1.71,
@@ -1458,7 +1458,7 @@
      "d": "2026-10-17",
      "r": "30",
      "side": "A",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 2,
      "ga": 0,
      "res": "W"
@@ -1788,7 +1788,7 @@
      "d": "2026-11-01",
      "r": "33",
      "side": "H",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 3,
      "ga": 2,
      "res": "W"
@@ -1886,7 +1886,7 @@
      "d": "2026-10-28",
      "r": "32",
      "side": "H",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 3,
      "ga": 2,
      "res": "W"
@@ -2091,7 +2091,7 @@
      "d": "2026-10-24",
      "r": "31",
      "side": "A",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 0,
      "ga": 2,
      "res": "L"
@@ -2403,7 +2403,7 @@
      "d": "2026-10-10",
      "r": "28",
      "side": "A",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 1,
      "ga": 4,
      "res": "L"
@@ -2920,7 +2920,7 @@
      "d": "2026-09-18",
      "r": "26",
      "side": "H",
-     "opp": "New York Red Bulls",
+     "opp": "Red Bull New York",
      "gf": 0,
      "ga": 1,
      "res": "L"

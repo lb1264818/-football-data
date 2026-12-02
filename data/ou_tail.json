@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01 03:03 UTC",
+ "fetched": "2026-12-02 03:10 UTC",
  "season": "2627",
  "sources": {
   "英超_2627": {
@@ -8,11 +8,11 @@
   },
   "意甲_2627": {
    "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
-   "n": 128
+   "n": 130
   },
   "西甲_2627": {
    "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
-   "n": 138
+   "n": 139
   },
   "法乙_2627": {
    "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
@@ -21,111 +21,6 @@
  },
  "errors": [],
  "rows": [
-  {
-   "lg": "英超",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Brighton",
-   "away": "Brentford",
-   "ft": [
-    "2",
-    "0"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.57,
-   "b365u": 2.38,
-   "avgo": 1.57,
-   "avgu": 2.3,
-   "cb365o": 1.67,
-   "cb365u": 2.2,
-   "cavgo": 1.64,
-   "cavgu": 2.19
-  },
-  {
-   "lg": "英超",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Crystal Palace",
-   "away": "Liverpool",
-   "ft": [
-    "1",
-    "3"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.57,
-   "b365u": 2.38,
-   "avgo": 1.54,
-   "avgu": 2.38,
-   "cb365o": 1.5,
-   "cb365u": 2.63,
-   "cavgo": 1.46,
-   "cavgu": 2.63
-  },
-  {
-   "lg": "英超",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Ipswich",
-   "away": "Bournemouth",
-   "ft": [
-    "1",
-    "2"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.73,
-   "b365u": 2.1,
-   "avgo": 1.67,
-   "avgu": 2.12,
-   "cb365o": 1.62,
-   "cb365u": 2.3,
-   "cavgo": 1.61,
-   "cavgu": 2.25
-  },
-  {
-   "lg": "英超",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Sunderland",
-   "away": "Chelsea",
-   "ft": [
-    "1",
-    "0"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.83,
-   "b365u": 2.03,
-   "avgo": 1.77,
-   "avgu": 1.97,
-   "cb365o": 1.8,
-   "cb365u": 2.0,
-   "cavgo": 1.82,
-   "cavgu": 1.93
-  },
-  {
-   "lg": "英超",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Man United",
-   "away": "Aston Villa",
-   "ft": [
-    "4",
-    "4"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.57,
-   "b365u": 2.38,
-   "avgo": 1.55,
-   "avgu": 2.34,
-   "cb365o": 1.44,
-   "cb365u": 2.75,
-   "cavgo": 1.43,
-   "cavgu": 2.72
-  },
   {
    "lg": "英超",
    "season": "2627",
@@ -549,111 +444,6 @@
   {
    "lg": "意甲",
    "season": "2627",
-   "date": "2026-11-08",
-   "home": "Napoli",
-   "away": "Lazio",
-   "ft": [
-    "1",
-    "1"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.73,
-   "b365u": 2.1,
-   "avgo": 1.71,
-   "avgu": 2.06,
-   "cb365o": 1.62,
-   "cb365u": 2.3,
-   "cavgo": 1.58,
-   "cavgu": 2.3
-  },
-  {
-   "lg": "意甲",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Genoa",
-   "away": "Milan",
-   "ft": [
-    "1",
-    "2"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 2.1,
-   "b365u": 1.73,
-   "avgo": 2.05,
-   "avgu": 1.72,
-   "cb365o": 1.91,
-   "cb365u": 1.91,
-   "cavgo": 1.96,
-   "cavgu": 1.8
-  },
-  {
-   "lg": "意甲",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Monza",
-   "away": "Atalanta",
-   "ft": [
-    "0",
-    "1"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.57,
-   "b365u": 2.38,
-   "avgo": 1.54,
-   "avgu": 2.38,
-   "cb365o": 1.5,
-   "cb365u": 2.63,
-   "cavgo": 1.48,
-   "cavgu": 2.55
-  },
-  {
-   "lg": "意甲",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Inter",
-   "away": "Como",
-   "ft": [
-    "2",
-    "0"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.5,
-   "b365u": 2.63,
-   "avgo": 1.46,
-   "avgu": 2.61,
-   "cb365o": 1.5,
-   "cb365u": 2.63,
-   "cavgo": 1.47,
-   "cavgu": 2.61
-  },
-  {
-   "lg": "意甲",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Fiorentina",
-   "away": "Juventus",
-   "ft": [
-    "2",
-    "2"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.8,
-   "b365u": 2.0,
-   "avgo": 1.75,
-   "avgu": 2.01,
-   "cb365o": 1.85,
-   "cb365u": 2.0,
-   "cavgo": 1.81,
-   "cavgu": 1.93
-  },
-  {
-   "lg": "意甲",
-   "season": "2627",
    "date": "2026-11-21",
    "home": "Como",
    "away": "Cagliari",
@@ -1030,109 +820,46 @@
    "cavgu": 1.88
   },
   {
-   "lg": "西甲",
+   "lg": "意甲",
    "season": "2627",
-   "date": "2026-11-08",
-   "home": "Elche",
-   "away": "Betis",
+   "date": "2026-11-30",
+   "home": "Lecce",
+   "away": "Atalanta",
    "ft": [
-    "0",
+    "1",
     "2"
    ],
    "line": 2.5,
    "src": "football-data",
-   "b365o": 1.67,
-   "b365u": 2.2,
-   "avgo": 1.62,
-   "avgu": 2.2,
+   "b365o": 1.62,
+   "b365u": 2.3,
+   "avgo": 1.6,
+   "avgu": 2.25,
    "cb365o": 1.44,
    "cb365u": 2.75,
    "cavgo": 1.44,
-   "cavgu": 2.73
+   "cavgu": 2.68
   },
   {
-   "lg": "西甲",
+   "lg": "意甲",
    "season": "2627",
-   "date": "2026-11-08",
-   "home": "Sociedad",
-   "away": "Vallecano",
-   "ft": [
-    "1",
-    "0"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.57,
-   "b365u": 2.38,
-   "avgo": 1.55,
-   "avgu": 2.35,
-   "cb365o": 1.62,
-   "cb365u": 2.3,
-   "cavgo": 1.6,
-   "cavgu": 2.28
-  },
-  {
-   "lg": "西甲",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Celta",
-   "away": "Levante",
+   "date": "2026-11-30",
+   "home": "Cagliari",
+   "away": "Milan",
    "ft": [
     "0",
-    "0"
+    "1"
    ],
    "line": 2.5,
    "src": "football-data",
-   "b365o": 1.93,
-   "b365u": 1.93,
-   "avgo": 1.87,
-   "avgu": 1.85,
-   "cb365o": 1.88,
-   "cb365u": 1.98,
-   "cavgo": 1.83,
-   "cavgu": 1.92
-  },
-  {
-   "lg": "西甲",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Villarreal",
-   "away": "Getafe",
-   "ft": [
-    "2",
-    "0"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.8,
-   "b365u": 2.0,
-   "avgo": 1.75,
-   "avgu": 1.99,
-   "cb365o": 1.73,
-   "cb365u": 2.1,
-   "cavgo": 1.75,
-   "cavgu": 2.02
-  },
-  {
-   "lg": "西甲",
-   "season": "2627",
-   "date": "2026-11-08",
-   "home": "Ath Madrid",
-   "away": "Barcelona",
-   "ft": [
-    "1",
-    "2"
-   ],
-   "line": 2.5,
-   "src": "football-data",
-   "b365o": 1.33,
-   "b365u": 3.4,
-   "avgo": 1.31,
-   "avgu": 3.33,
-   "cb365o": 1.36,
-   "cb365u": 3.2,
-   "cavgo": 1.31,
-   "cavgu": 3.3
+   "b365o": 1.91,
+   "b365u": 1.91,
+   "avgo": 1.82,
+   "avgu": 1.92,
+   "cb365o": 1.8,
+   "cb365u": 2.0,
+   "cavgo": 1.77,
+   "cavgu": 1.99
   },
   {
    "lg": "西甲",
@@ -1532,6 +1259,27 @@
    "cb365u": 2.2,
    "cavgo": 1.66,
    "cavgu": 2.15
+  },
+  {
+   "lg": "西甲",
+   "season": "2627",
+   "date": "2026-11-30",
+   "home": "Espanol",
+   "away": "Getafe",
+   "ft": [
+    "0",
+    "0"
+   ],
+   "line": 2.5,
+   "src": "football-data",
+   "b365o": 2.5,
+   "b365u": 1.53,
+   "avgo": 2.41,
+   "avgu": 1.52,
+   "cb365o": 2.38,
+   "cb365u": 1.57,
+   "cavgo": 2.34,
+   "cavgu": 1.55
   },
   {
    "lg": "法乙",

@@ -1,32 +1,32 @@
 {
- "fetched": "2026-12-01 03:04 UTC",
+ "fetched": "2026-12-02 03:11 UTC",
  "since": "2026-11-23",
- "today": "2026-12-01",
- "data_last_date": "2026-11-29",
+ "today": "2026-12-02",
+ "data_last_date": "2026-11-30",
  "rule": {
   "market": "ou2.5",
   "sig": 0.06,
   "desc": "bet only when total-goals T moves >=0.06 toward one side, follow the move"
  },
  "all": {
-  "n": 910,
-  "hit": 0.5626,
-  "units": 46.69,
-  "roi": 0.0513,
-  "z_roi": 1.57,
+  "n": 914,
+  "hit": 0.5624,
+  "units": 45.75,
+  "roi": 0.0501,
+  "z_roi": 1.53,
   "clv_mean": 1.96,
-  "clv_pos": 0.5637,
+  "clv_pos": 0.5635,
   "z_clv": 12.43
  },
  "live": {
-  "n": 71,
-  "hit": 0.5211,
-  "units": 2.12,
-  "roi": 0.0299,
-  "z_roi": 0.24,
-  "clv_mean": 1.71,
-  "clv_pos": 0.5493,
-  "z_clv": 3.27
+  "n": 75,
+  "hit": 0.52,
+  "units": 1.18,
+  "roi": 0.0157,
+  "z_roi": 0.13,
+  "clv_mean": 1.66,
+  "clv_pos": 0.5467,
+  "z_clv": 3.29
  },
  "hist": {
   "n": 839,
@@ -39,24 +39,24 @@
   "z_clv": 11.99
  },
  "trade": {
-  "n": 425,
-  "hit": 0.6141,
-  "units": 52.33,
-  "roi": 0.1231,
-  "z_roi": 2.68,
+  "n": 426,
+  "hit": 0.615,
+  "units": 52.95,
+  "roi": 0.1243,
+  "z_roi": 2.71,
   "clv_mean": 5.05,
-  "clv_pos": 0.9035,
-  "z_clv": 19.7
+  "clv_pos": 0.9038,
+  "z_clv": 19.76
  },
  "watch": {
-  "n": 485,
-  "hit": 0.5175,
-  "units": -5.64,
-  "roi": -0.0116,
-  "z_roi": -0.25,
+  "n": 488,
+  "hit": 0.5164,
+  "units": -7.2,
+  "roi": -0.0148,
+  "z_roi": -0.32,
   "clv_mean": -0.74,
-  "clv_pos": 0.266,
-  "z_clv": -10.43
+  "clv_pos": 0.2664,
+  "z_clv": -10.49
  },
  "thresholds": {
   "watch_min": 0.06,
@@ -65,36 +65,36 @@
  "by_band": [
   {
    "band": "0.06~0.10",
-   "n": 302,
-   "hit": 0.5033,
-   "units": -11.81,
-   "roi": -0.0391,
-   "z_roi": -0.67,
+   "n": 303,
+   "hit": 0.5017,
+   "units": -12.81,
+   "roi": -0.0423,
+   "z_roi": -0.73,
    "clv_mean": -1.43,
-   "clv_pos": 0.0464,
-   "z_clv": -24.74
+   "clv_pos": 0.0462,
+   "z_clv": -24.75
   },
   {
    "band": "0.10~0.15",
-   "n": 183,
-   "hit": 0.541,
-   "units": 6.17,
-   "roi": 0.0337,
-   "z_roi": 0.44,
-   "clv_mean": 0.39,
-   "clv_pos": 0.6284,
-   "z_clv": 3.15
+   "n": 185,
+   "hit": 0.5405,
+   "units": 5.61,
+   "roi": 0.0303,
+   "z_roi": 0.4,
+   "clv_mean": 0.37,
+   "clv_pos": 0.627,
+   "z_clv": 3.01
   },
   {
    "band": "0.15~9.99",
-   "n": 425,
-   "hit": 0.6141,
-   "units": 52.33,
-   "roi": 0.1231,
-   "z_roi": 2.68,
+   "n": 426,
+   "hit": 0.615,
+   "units": 52.95,
+   "roi": 0.1243,
+   "z_roi": 2.71,
    "clv_mean": 5.05,
-   "clv_pos": 0.9035,
-   "z_clv": 19.7
+   "clv_pos": 0.9038,
+   "z_clv": 19.76
   }
  ],
  "by_league": {
@@ -109,24 +109,24 @@
    "z_clv": 4.41
   },
   "ITA": {
-   "n": 97,
-   "hit": 0.5773,
-   "units": 5.64,
-   "roi": 0.0581,
-   "z_roi": 0.61,
-   "clv_mean": 2.66,
-   "clv_pos": 0.7216,
-   "z_clv": 6.42
+   "n": 99,
+   "hit": 0.5758,
+   "units": 5.26,
+   "roi": 0.0531,
+   "z_roi": 0.56,
+   "clv_mean": 2.68,
+   "clv_pos": 0.7273,
+   "z_clv": 6.56
   },
   "ESP": {
-   "n": 107,
-   "hit": 0.4953,
-   "units": -12.74,
-   "roi": -0.1191,
-   "z_roi": -1.29,
-   "clv_mean": 2.09,
-   "clv_pos": 0.5514,
-   "z_clv": 5.16
+   "n": 108,
+   "hit": 0.4907,
+   "units": -13.74,
+   "roi": -0.1272,
+   "z_roi": -1.39,
+   "clv_mean": 2.07,
+   "clv_pos": 0.5463,
+   "z_clv": 5.14
   },
   "FRA1": {
    "n": 83,
@@ -189,14 +189,14 @@
    "z_clv": 5.27
   },
   "POR": {
-   "n": 68,
-   "hit": 0.5441,
-   "units": -1.62,
-   "roi": -0.0238,
-   "z_roi": -0.21,
-   "clv_mean": 1.88,
-   "clv_pos": 0.6324,
-   "z_clv": 4.05
+   "n": 69,
+   "hit": 0.5507,
+   "units": -1.18,
+   "roi": -0.0171,
+   "z_roi": -0.15,
+   "clv_mean": 1.81,
+   "clv_pos": 0.6232,
+   "z_clv": 3.9
   },
   "SCO": {
    "n": 57,
@@ -214,10 +214,10 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "489",
+  "remaining": "463",
   "n_sig": 0,
   "signals": [],
-  "snap_n": 158,
+  "snap_n": 165,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"
