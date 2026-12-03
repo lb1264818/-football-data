@@ -1,32 +1,23 @@
 {
  "league": "巴甲",
  "season": "2026",
- "ft": 370,
+ "ft": 380,
  "teams": {
   "Atlético Mineiro": {
    "home_n": 19,
    "home_gf": 1.47,
    "home_ga": 1.11,
-   "away_n": 18,
-   "away_gf": 0.94,
-   "away_ga": 1.22,
+   "away_n": 19,
+   "away_gf": 0.95,
+   "away_ga": 1.26,
    "home_gf_x": 1.56,
    "home_ga_x": 0.94,
-   "away_gf_x": 0.76,
-   "away_ga_x": 1.29,
-   "total_n": 37,
-   "form6": "LLLDDL",
+   "away_gf_x": 0.78,
+   "away_ga_x": 1.33,
+   "total_n": 38,
+   "form6": "LLDDLL",
    "form6_pts": 2,
    "recent": [
-    {
-     "d": "2026-10-03",
-     "r": "21",
-     "side": "H",
-     "opp": "Bragantino",
-     "gf": 1,
-     "ga": 0,
-     "res": "W"
-    },
     {
      "d": "2026-10-08",
      "r": "29",
@@ -107,33 +98,33 @@
      "gf": 0,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Bahia",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
     }
    ]
   },
   "Palmeiras": {
-   "home_n": 18,
-   "home_gf": 2.06,
-   "home_ga": 0.67,
+   "home_n": 19,
+   "home_gf": 2.0,
+   "home_ga": 0.68,
    "away_n": 19,
    "away_gf": 1.42,
    "away_ga": 0.89,
-   "home_gf_x": 1.29,
-   "home_ga_x": 0.57,
+   "home_gf_x": 1.27,
+   "home_ga_x": 0.6,
    "away_gf_x": 1.28,
    "away_ga_x": 0.94,
-   "total_n": 37,
-   "form6": "WDWLDL",
-   "form6_pts": 8,
+   "total_n": 38,
+   "form6": "DWLDLD",
+   "form6_pts": 6,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "A",
-     "opp": "Grêmio",
-     "gf": 0,
-     "ga": 0,
-     "res": "D"
-    },
     {
      "d": "2026-10-09",
      "r": "29",
@@ -214,6 +205,15 @@
      "gf": 0,
      "ga": 3,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Coritiba",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
@@ -221,26 +221,17 @@
    "home_n": 19,
    "home_gf": 1.37,
    "home_ga": 2.11,
-   "away_n": 18,
-   "away_gf": 0.61,
-   "away_ga": 1.89,
+   "away_n": 19,
+   "away_gf": 0.58,
+   "away_ga": 1.79,
    "home_gf_x": 1.43,
    "home_ga_x": 1.57,
-   "away_gf_x": 0.65,
-   "away_ga_x": 1.76,
-   "total_n": 37,
-   "form6": "LLLLLW",
-   "form6_pts": 3,
+   "away_gf_x": 0.61,
+   "away_ga_x": 1.67,
+   "total_n": 38,
+   "form6": "LLLLWD",
+   "form6_pts": 4,
    "recent": [
-    {
-     "d": "2026-10-07",
-     "r": "29",
-     "side": "A",
-     "opp": "Vitória",
-     "gf": 0,
-     "ga": 4,
-     "res": "L"
-    },
     {
      "d": "2026-10-12",
      "r": "30",
@@ -321,13 +312,22 @@
      "gf": 3,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Flamengo",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
     }
    ]
   },
   "Santos": {
-   "home_n": 18,
-   "home_gf": 1.28,
-   "home_ga": 1.28,
+   "home_n": 19,
+   "home_gf": 1.42,
+   "home_ga": 1.21,
    "away_n": 19,
    "away_gf": 1.63,
    "away_ga": 1.58,
@@ -335,19 +335,10 @@
    "home_ga_x": 1.28,
    "away_gf_x": 1.61,
    "away_ga_x": 1.44,
-   "total_n": 37,
-   "form6": "DDLWLW",
-   "form6_pts": 8,
+   "total_n": 38,
+   "form6": "DLWLWW",
+   "form6_pts": 10,
    "recent": [
-    {
-     "d": "2026-10-02",
-     "r": "21",
-     "side": "A",
-     "opp": "São Paulo",
-     "gf": 2,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-10-08",
      "r": "29",
@@ -428,6 +419,15 @@
      "gf": 3,
      "ga": 2,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Botafogo",
+     "gf": 4,
+     "ga": 0,
+     "res": "W"
     }
    ]
   },
@@ -435,26 +435,17 @@
    "home_n": 19,
    "home_gf": 1.32,
    "home_ga": 0.95,
-   "away_n": 18,
-   "away_gf": 1.06,
-   "away_ga": 1.44,
+   "away_n": 19,
+   "away_gf": 1.16,
+   "away_ga": 1.37,
    "home_gf_x": 1.17,
    "home_ga_x": 1.0,
-   "away_gf_x": 1.06,
-   "away_ga_x": 1.29,
-   "total_n": 37,
-   "form6": "LWDWDW",
-   "form6_pts": 11,
+   "away_gf_x": 1.17,
+   "away_ga_x": 1.22,
+   "total_n": 38,
+   "form6": "WDWDWW",
+   "form6_pts": 14,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "H",
-     "opp": "Fluminense",
-     "gf": 1,
-     "ga": 3,
-     "res": "L"
-    },
     {
      "d": "2026-10-07",
      "r": "29",
@@ -535,33 +526,33 @@
      "gf": 3,
      "ga": 1,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Remo",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
     }
    ]
   },
   "Bahia": {
-   "home_n": 18,
-   "home_gf": 1.44,
+   "home_n": 19,
+   "home_gf": 1.47,
    "home_ga": 1.11,
    "away_n": 19,
    "away_gf": 1.37,
    "away_ga": 1.42,
-   "home_gf_x": 1.44,
+   "home_gf_x": 1.47,
    "home_ga_x": 1.11,
    "away_gf_x": 1.39,
    "away_ga_x": 1.28,
-   "total_n": 37,
-   "form6": "DWLDLW",
-   "form6_pts": 8,
+   "total_n": 38,
+   "form6": "WLDLWW",
+   "form6_pts": 10,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "A",
-     "opp": "Athletico Paranaense",
-     "gf": 1,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-09",
      "r": "29",
@@ -642,6 +633,15 @@
      "gf": 2,
      "ga": 1,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Atlético Mineiro",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
     }
    ]
   },
@@ -649,26 +649,17 @@
    "home_n": 19,
    "home_gf": 1.26,
    "home_ga": 1.26,
-   "away_n": 18,
-   "away_gf": 1.06,
-   "away_ga": 1.67,
+   "away_n": 19,
+   "away_gf": 1.05,
+   "away_ga": 1.63,
    "home_gf_x": 1.26,
    "home_ga_x": 1.26,
-   "away_gf_x": 1.2,
-   "away_ga_x": 1.13,
-   "total_n": 37,
-   "form6": "LWLLWD",
-   "form6_pts": 7,
+   "away_gf_x": 1.19,
+   "away_ga_x": 1.12,
+   "total_n": 38,
+   "form6": "WLLWDD",
+   "form6_pts": 8,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "28",
-     "side": "A",
-     "opp": "Vasco da Gama",
-     "gf": 0,
-     "ga": 5,
-     "res": "L"
-    },
     {
      "d": "2026-10-09",
      "r": "29",
@@ -749,33 +740,33 @@
      "gf": 2,
      "ga": 2,
      "res": "D"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Palmeiras",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
   "Bragantino": {
-   "home_n": 18,
-   "home_gf": 1.67,
+   "home_n": 19,
+   "home_gf": 1.68,
    "home_ga": 1.0,
    "away_n": 19,
    "away_gf": 0.84,
    "away_ga": 1.26,
-   "home_gf_x": 1.38,
+   "home_gf_x": 1.41,
    "home_ga_x": 0.88,
    "away_gf_x": 0.84,
    "away_ga_x": 1.26,
-   "total_n": 37,
-   "form6": "LWWLWL",
-   "form6_pts": 9,
+   "total_n": 38,
+   "form6": "WWLWLW",
+   "form6_pts": 12,
    "recent": [
-    {
-     "d": "2026-10-03",
-     "r": "21",
-     "side": "A",
-     "opp": "Atlético Mineiro",
-     "gf": 0,
-     "ga": 1,
-     "res": "L"
-    },
     {
      "d": "2026-10-07",
      "r": "29",
@@ -856,6 +847,15 @@
      "gf": 0,
      "ga": 1,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Fluminense",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
     }
    ]
   },
@@ -863,26 +863,17 @@
    "home_n": 19,
    "home_gf": 1.68,
    "home_ga": 0.95,
-   "away_n": 18,
-   "away_gf": 1.39,
-   "away_ga": 1.39,
+   "away_n": 19,
+   "away_gf": 1.37,
+   "away_ga": 1.42,
    "home_gf_x": 1.56,
    "home_ga_x": 1.0,
-   "away_gf_x": 1.39,
-   "away_ga_x": 1.39,
-   "total_n": 37,
-   "form6": "LWWWWL",
+   "away_gf_x": 1.37,
+   "away_ga_x": 1.42,
+   "total_n": 38,
+   "form6": "WWWWLL",
    "form6_pts": 12,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "A",
-     "opp": "Corinthians",
-     "gf": 3,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-10-09",
      "r": "29",
@@ -963,33 +954,33 @@
      "gf": 0,
      "ga": 1,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Bragantino",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
     }
    ]
   },
   "Grêmio": {
-   "home_n": 18,
-   "home_gf": 1.5,
-   "home_ga": 1.17,
+   "home_n": 19,
+   "home_gf": 1.47,
+   "home_ga": 1.11,
    "away_n": 19,
    "away_gf": 0.74,
    "away_ga": 1.53,
-   "home_gf_x": 1.25,
-   "home_ga_x": 0.88,
+   "home_gf_x": 1.24,
+   "home_ga_x": 0.82,
    "away_gf_x": 0.74,
    "away_ga_x": 1.53,
-   "total_n": 37,
-   "form6": "WWLDWL",
+   "total_n": 38,
+   "form6": "WLDWLW",
    "form6_pts": 10,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "H",
-     "opp": "Palmeiras",
-     "gf": 0,
-     "ga": 0,
-     "res": "D"
-    },
     {
      "d": "2026-10-07",
      "r": "29",
@@ -1070,6 +1061,15 @@
      "gf": 1,
      "ga": 3,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Mirassol",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
     }
    ]
   },
@@ -1077,26 +1077,17 @@
    "home_n": 19,
    "home_gf": 1.32,
    "home_ga": 1.16,
-   "away_n": 18,
-   "away_gf": 0.94,
-   "away_ga": 1.5,
+   "away_n": 19,
+   "away_gf": 1.0,
+   "away_ga": 1.58,
    "home_gf_x": 1.12,
    "home_ga_x": 0.94,
-   "away_gf_x": 0.94,
-   "away_ga_x": 1.5,
-   "total_n": 37,
-   "form6": "WLWLLW",
-   "form6_pts": 9,
+   "away_gf_x": 1.0,
+   "away_ga_x": 1.58,
+   "total_n": 38,
+   "form6": "LWLLWL",
+   "form6_pts": 6,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "A",
-     "opp": "São Paulo",
-     "gf": 0,
-     "ga": 1,
-     "res": "L"
-    },
     {
      "d": "2026-10-07",
      "r": "29",
@@ -1177,33 +1168,33 @@
      "gf": 1,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Cruzeiro",
+     "gf": 2,
+     "ga": 3,
+     "res": "L"
     }
    ]
   },
   "Athletico Paranaense": {
-   "home_n": 18,
-   "home_gf": 1.78,
+   "home_n": 19,
+   "home_gf": 1.74,
    "home_ga": 1.11,
    "away_n": 19,
    "away_gf": 1.26,
    "away_ga": 1.58,
-   "home_gf_x": 1.5,
+   "home_gf_x": 1.47,
    "home_ga_x": 1.06,
    "away_gf_x": 1.11,
    "away_ga_x": 1.61,
-   "total_n": 37,
-   "form6": "DLLLWL",
+   "total_n": 38,
+   "form6": "LLLWLD",
    "form6_pts": 4,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "H",
-     "opp": "Bahia",
-     "gf": 2,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-10-08",
      "r": "29",
@@ -1284,6 +1275,15 @@
      "gf": 0,
      "ga": 3,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "São Paulo",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
@@ -1291,26 +1291,17 @@
    "home_n": 19,
    "home_gf": 1.42,
    "home_ga": 1.05,
-   "away_n": 18,
-   "away_gf": 0.94,
-   "away_ga": 2.06,
+   "away_n": 19,
+   "away_gf": 0.89,
+   "away_ga": 2.11,
    "home_gf_x": 1.19,
    "home_ga_x": 0.94,
-   "away_gf_x": 0.69,
-   "away_ga_x": 1.88,
-   "total_n": 37,
-   "form6": "DLLWWL",
-   "form6_pts": 7,
+   "away_gf_x": 0.65,
+   "away_ga_x": 1.94,
+   "total_n": 38,
+   "form6": "LLWWLL",
+   "form6_pts": 6,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "H",
-     "opp": "Cruzeiro",
-     "gf": 1,
-     "ga": 3,
-     "res": "L"
-    },
     {
      "d": "2026-10-07",
      "r": "29",
@@ -1391,33 +1382,33 @@
      "gf": 2,
      "ga": 3,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Vasco da Gama",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
     }
    ]
   },
   "Remo": {
-   "home_n": 18,
-   "home_gf": 1.33,
-   "home_ga": 1.22,
+   "home_n": 19,
+   "home_gf": 1.26,
+   "home_ga": 1.32,
    "away_n": 19,
    "away_gf": 0.95,
    "away_ga": 2.21,
-   "home_gf_x": 1.18,
-   "home_ga_x": 1.24,
+   "home_gf_x": 1.11,
+   "home_ga_x": 1.33,
    "away_gf_x": 0.81,
    "away_ga_x": 1.75,
-   "total_n": 37,
-   "form6": "LWLWLL",
+   "total_n": 38,
+   "form6": "WLWLLL",
    "form6_pts": 6,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "28",
-     "side": "H",
-     "opp": "Santos",
-     "gf": 1,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-07",
      "r": "29",
@@ -1498,6 +1489,15 @@
      "gf": 1,
      "ga": 3,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Corinthians",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
     }
    ]
   },
@@ -1505,26 +1505,17 @@
    "home_n": 19,
    "home_gf": 1.42,
    "home_ga": 1.16,
-   "away_n": 18,
-   "away_gf": 0.83,
-   "away_ga": 1.5,
+   "away_n": 19,
+   "away_gf": 0.79,
+   "away_ga": 1.47,
    "home_gf_x": 1.44,
    "home_ga_x": 0.94,
-   "away_gf_x": 0.83,
-   "away_ga_x": 1.5,
-   "total_n": 37,
-   "form6": "DLWDLW",
-   "form6_pts": 8,
+   "away_gf_x": 0.79,
+   "away_ga_x": 1.47,
+   "total_n": 38,
+   "form6": "LWDLWL",
+   "form6_pts": 7,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "28",
-     "side": "H",
-     "opp": "Botafogo",
-     "gf": 2,
-     "ga": 0,
-     "res": "W"
-    },
     {
      "d": "2026-10-07",
      "r": "29",
@@ -1605,33 +1596,33 @@
      "gf": 3,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Grêmio",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
     }
    ]
   },
   "Vasco da Gama": {
-   "home_n": 18,
-   "home_gf": 1.5,
-   "home_ga": 1.39,
+   "home_n": 19,
+   "home_gf": 1.58,
+   "home_ga": 1.32,
    "away_n": 19,
    "away_gf": 1.16,
    "away_ga": 1.42,
-   "home_gf_x": 1.31,
-   "home_ga_x": 1.31,
+   "home_gf_x": 1.41,
+   "home_ga_x": 1.24,
    "away_gf_x": 1.18,
    "away_ga_x": 1.12,
-   "total_n": 37,
-   "form6": "LWWWLW",
-   "form6_pts": 12,
+   "total_n": 38,
+   "form6": "WWWLWW",
+   "form6_pts": 15,
    "recent": [
-    {
-     "d": "2026-10-07",
-     "r": "29",
-     "side": "A",
-     "opp": "Botafogo",
-     "gf": 2,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-10-10",
      "r": "30",
@@ -1712,6 +1703,15 @@
      "gf": 2,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Vitória",
+     "gf": 3,
+     "ga": 0,
+     "res": "W"
     }
    ]
   },
@@ -1719,26 +1719,17 @@
    "home_n": 19,
    "home_gf": 1.47,
    "home_ga": 0.79,
-   "away_n": 18,
-   "away_gf": 0.83,
-   "away_ga": 1.5,
+   "away_n": 19,
+   "away_gf": 0.84,
+   "away_ga": 1.47,
    "home_gf_x": 1.33,
    "home_ga_x": 0.78,
-   "away_gf_x": 0.83,
-   "away_ga_x": 1.5,
-   "total_n": 37,
-   "form6": "DLDLDW",
+   "away_gf_x": 0.84,
+   "away_ga_x": 1.47,
+   "total_n": 38,
+   "form6": "LDLDWD",
    "form6_pts": 6,
    "recent": [
-    {
-     "d": "2026-10-02",
-     "r": "21",
-     "side": "H",
-     "opp": "Santos",
-     "gf": 1,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-08",
      "r": "29",
@@ -1819,33 +1810,33 @@
      "gf": 3,
      "ga": 1,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Athletico Paranaense",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
   "Flamengo": {
-   "home_n": 18,
-   "home_gf": 2.06,
-   "home_ga": 0.78,
+   "home_n": 19,
+   "home_gf": 1.95,
+   "home_ga": 0.74,
    "away_n": 19,
    "away_gf": 2.05,
    "away_ga": 1.0,
-   "home_gf_x": 2.06,
-   "home_ga_x": 0.78,
+   "home_gf_x": 1.95,
+   "home_ga_x": 0.74,
    "away_gf_x": 1.47,
    "away_ga_x": 1.13,
-   "total_n": 37,
-   "form6": "WWWWDD",
-   "form6_pts": 14,
+   "total_n": 38,
+   "form6": "WWWDDD",
+   "form6_pts": 12,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "H",
-     "opp": "Bragantino",
-     "gf": 2,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-10-08",
      "r": "29",
@@ -1926,6 +1917,15 @@
      "gf": 2,
      "ga": 2,
      "res": "D"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Chapecoense",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
     }
    ]
   },
@@ -1933,26 +1933,17 @@
    "home_n": 19,
    "home_gf": 1.53,
    "home_ga": 1.32,
-   "away_n": 18,
-   "away_gf": 1.06,
-   "away_ga": 1.94,
+   "away_n": 19,
+   "away_gf": 1.0,
+   "away_ga": 2.05,
    "home_gf_x": 1.39,
    "home_ga_x": 1.39,
    "away_gf_x": 0.79,
    "away_ga_x": 1.5,
-   "total_n": 37,
-   "form6": "LLWLDL",
+   "total_n": 38,
+   "form6": "LWLDLL",
    "form6_pts": 4,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "28",
-     "side": "A",
-     "opp": "Mirassol",
-     "gf": 0,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-07",
      "r": "29",
@@ -2033,33 +2024,33 @@
      "gf": 1,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "A",
+     "opp": "Santos",
+     "gf": 0,
+     "ga": 4,
+     "res": "L"
     }
    ]
   },
   "Cruzeiro": {
-   "home_n": 18,
-   "home_gf": 1.78,
-   "home_ga": 1.06,
+   "home_n": 19,
+   "home_gf": 1.84,
+   "home_ga": 1.11,
    "away_n": 19,
    "away_gf": 1.47,
    "away_ga": 1.63,
-   "home_gf_x": 1.78,
-   "home_ga_x": 1.06,
+   "home_gf_x": 1.84,
+   "home_ga_x": 1.11,
    "away_gf_x": 1.4,
    "away_ga_x": 1.13,
-   "total_n": 37,
+   "total_n": 38,
    "form6": "WWWWWW",
    "form6_pts": 18,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "28",
-     "side": "A",
-     "opp": "Vitória",
-     "gf": 3,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-10-08",
      "r": "29",
@@ -2139,6 +2130,15 @@
      "opp": "Fluminense",
      "gf": 1,
      "ga": 0,
+     "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "38",
+     "side": "H",
+     "opp": "Internacional",
+     "gf": 3,
+     "ga": 2,
      "res": "W"
     }
    ]

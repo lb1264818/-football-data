@@ -1,10 +1,10 @@
-anchor_only @ 2026-12-02 11:11 CST
+anchor_only @ 2026-12-03 11:24 CST
 窗口: 现在-6h ~ 现在+48h
-Odds API /sports: 78 个在售盘口组, 剩余额度 463
+Odds API /sports: 74 个在售盘口组, 剩余额度 437
   欧冠     soccer_uefa_champs_league              窗内  0 场  已花 3 credit
   欧联     soccer_uefa_europa_league              窗内  0 场  已花 6 credit
   欧协     soccer_uefa_europa_conference_league   窗内  0 场  已花 9 credit
-  巴甲     soccer_brazil_campeonato               窗内 10 场  已花 12 credit
-  美职     soccer_usa_mls                         窗内  3 场  已花 15 credit
-额度守卫: 已花 15, 剩 448 —— 停止请求
-Odds API 结果: 场次 13 / 1X2 13 / 亚盘 4 / 大小球 13 / 额度 448
+  美职     soccer_usa_mls                         窗内  2 场  已花 12 credit
+  英冠     soccer_efl_champ                       窗内  1 场  已花 15 credit
+额度守卫: 已花 15, 剩 422 —— 停止请求
+Odds API 结果: 场次 3 / 1X2 3 / 亚盘 0 / 大小球 3 / 额度 422
