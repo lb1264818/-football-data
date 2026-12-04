@@ -1,7 +1,7 @@
 {
  "league": "英超",
  "season": "2026-2027",
- "ft": 129,
+ "ft": 130,
  "teams": {
   "Arsenal": {
    "home_n": 6,
@@ -1181,29 +1181,20 @@
    ]
   },
   "Tottenham Hotspur": {
-   "home_n": 6,
-   "home_gf": 1.5,
+   "home_n": 7,
+   "home_gf": 1.43,
    "home_ga": 1.0,
    "away_n": 6,
    "away_gf": 0.83,
    "away_ga": 0.83,
-   "home_gf_x": 1.5,
+   "home_gf_x": 1.43,
    "home_ga_x": 1.0,
    "away_gf_x": 0.83,
    "away_ga_x": 0.83,
-   "total_n": 12,
-   "form6": "WWWLWW",
-   "form6_pts": 15,
+   "total_n": 13,
+   "form6": "WWLWWD",
+   "form6_pts": 13,
    "recent": [
-    {
-     "d": "2026-09-05",
-     "r": "3",
-     "side": "A",
-     "opp": "Nottingham Forest",
-     "gf": 0,
-     "ga": 0,
-     "res": "D"
-    },
     {
      "d": "2026-09-12",
      "r": "4",
@@ -1284,6 +1275,15 @@
      "gf": 2,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "13",
+     "side": "H",
+     "opp": "Fulham",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
@@ -1933,26 +1933,17 @@
    "home_n": 6,
    "home_gf": 1.33,
    "home_ga": 1.67,
-   "away_n": 6,
-   "away_gf": 0.67,
-   "away_ga": 0.83,
+   "away_n": 7,
+   "away_gf": 0.71,
+   "away_ga": 0.86,
    "home_gf_x": 1.33,
    "home_ga_x": 1.67,
-   "away_gf_x": 0.67,
-   "away_ga_x": 0.83,
-   "total_n": 12,
-   "form6": "WWDDDL",
-   "form6_pts": 9,
+   "away_gf_x": 0.71,
+   "away_ga_x": 0.86,
+   "total_n": 13,
+   "form6": "WDDDLD",
+   "form6_pts": 7,
    "recent": [
-    {
-     "d": "2026-09-05",
-     "r": "3",
-     "side": "H",
-     "opp": "Crystal Palace",
-     "gf": 2,
-     "ga": 3,
-     "res": "L"
-    },
     {
      "d": "2026-09-12",
      "r": "4",
@@ -2033,6 +2024,15 @@
      "gf": 1,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "13",
+     "side": "A",
+     "opp": "Tottenham Hotspur",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },

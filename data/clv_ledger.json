@@ -1,6 +1,6 @@
 {
  "since": "2026-11-23",
- "updated": "2026-12-03 03:23 UTC",
+ "updated": "2026-12-04 02:58 UTC",
  "entries": {
   "EPL|2026-08-22|Hull|Man United": {
    "lg": "EPL",
@@ -20109,6 +20109,226 @@
    "won": true,
    "units": 0.44,
    "clv_pct": -3.1
+  },
+  "EPL|2026-12-02|Hull|Nott'm Forest": {
+   "lg": "EPL",
+   "d": "2026-12-02",
+   "h": "Hull",
+   "a": "Nott'm Forest",
+   "dT": -0.1054,
+   "pick": "UNDER",
+   "odds": 1.91,
+   "fair_close": 0.47368421052631576,
+   "closing_line": 2.569,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    1,
+    1
+   ],
+   "tot": 2,
+   "won": true,
+   "units": 0.91,
+   "clv_pct": 0.53
+  },
+  "EPL|2026-12-02|Liverpool|Sunderland": {
+   "lg": "EPL",
+   "d": "2026-12-02",
+   "h": "Liverpool",
+   "a": "Sunderland",
+   "dT": -0.0725,
+   "pick": "UNDER",
+   "odds": 2.38,
+   "fair_close": 0.586734693877551,
+   "closing_line": 3.045,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    2,
+    1
+   ],
+   "tot": 3,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": -1.64
+  },
+  "EPL|2026-12-02|Man City|Leeds": {
+   "lg": "EPL",
+   "d": "2026-12-02",
+   "h": "Man City",
+   "a": "Leeds",
+   "dT": -0.1541,
+   "pick": "UNDER",
+   "odds": 2.38,
+   "fair_close": 0.5684754521963824,
+   "closing_line": 2.963,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    2,
+    0
+   ],
+   "tot": 2,
+   "won": true,
+   "units": 1.38,
+   "clv_pct": 2.7
+  },
+  "EPL|2026-12-02|Aston Villa|Everton": {
+   "lg": "EPL",
+   "d": "2026-12-02",
+   "h": "Aston Villa",
+   "a": "Everton",
+   "dT": -0.093,
+   "pick": "UNDER",
+   "odds": 2.1,
+   "fair_close": 0.5263157894736842,
+   "closing_line": 2.782,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    2,
+    1
+   ],
+   "tot": 3,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": -0.53
+  },
+  "EPL|2026-12-02|Newcastle|Man United": {
+   "lg": "EPL",
+   "d": "2026-12-02",
+   "h": "Newcastle",
+   "a": "Man United",
+   "dT": -0.1642,
+   "pick": "UNDER",
+   "odds": 2.63,
+   "fair_close": 0.6025316455696202,
+   "closing_line": 3.117,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    2,
+    1
+   ],
+   "tot": 3,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": 4.53
+  },
+  "ESP|2026-12-02|Barcelona|Ath Madrid": {
+   "lg": "ESP",
+   "d": "2026-12-02",
+   "h": "Barcelona",
+   "a": "Ath Madrid",
+   "dT": -0.0937,
+   "pick": "UNDER",
+   "odds": 3.75,
+   "fair_close": 0.7291666666666667,
+   "closing_line": 3.788,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    2,
+    1
+   ],
+   "tot": 3,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": 1.56
+  },
+  "SCO|2026-12-02|Dundee|Celtic": {
+   "lg": "SCO",
+   "d": "2026-12-02",
+   "h": "Dundee",
+   "a": "Celtic",
+   "dT": -0.2626,
+   "pick": "UNDER",
+   "odds": 2.75,
+   "fair_close": 0.6025316455696202,
+   "closing_line": 3.117,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    1,
+    3
+   ],
+   "tot": 4,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": 9.3
+  },
+  "SCO|2026-12-02|Falkirk|Motherwell": {
+   "lg": "SCO",
+   "d": "2026-12-02",
+   "h": "Falkirk",
+   "a": "Motherwell",
+   "dT": -0.289,
+   "pick": "UNDER",
+   "odds": 2.2,
+   "fair_close": 0.5,
+   "closing_line": 2.674,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    1,
+    1
+   ],
+   "tot": 2,
+   "won": true,
+   "units": 1.2,
+   "clv_pct": 10.0
+  },
+  "SCO|2026-12-02|Rangers|Dundee United": {
+   "lg": "SCO",
+   "d": "2026-12-02",
+   "h": "Rangers",
+   "a": "Dundee United",
+   "dT": -0.0937,
+   "pick": "UNDER",
+   "odds": 3.75,
+   "fair_close": 0.7291666666666667,
+   "closing_line": 3.788,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    3,
+    0
+   ],
+   "tot": 3,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": 1.56
+  },
+  "SCO|2026-12-02|St Johnstone|St Mirren": {
+   "lg": "SCO",
+   "d": "2026-12-02",
+   "h": "St Johnstone",
+   "a": "St Mirren",
+   "dT": -0.0877,
+   "pick": "UNDER",
+   "odds": 2.2,
+   "fair_close": 0.5483028720626633,
+   "closing_line": 2.875,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-04",
+   "ft": [
+    1,
+    4
+   ],
+   "tot": 5,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": -0.63
   }
  }
 }

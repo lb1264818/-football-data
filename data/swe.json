@@ -1,7 +1,7 @@
 {
  "league": "瑞超",
  "season": "2026",
- "ft": 242,
+ "ft": 243,
  "teams": {
   "Degerfors": {
    "home_n": 15,
@@ -863,26 +863,17 @@
    "home_n": 15,
    "home_gf": 1.67,
    "home_ga": 1.73,
-   "away_n": 15,
-   "away_gf": 0.87,
-   "away_ga": 2.4,
+   "away_n": 16,
+   "away_gf": 0.88,
+   "away_ga": 2.31,
    "home_gf_x": 1.17,
    "home_ga_x": 1.42,
    "away_gf_x": 0.92,
-   "away_ga_x": 1.67,
-   "total_n": 30,
-   "form6": "DLLDWW",
+   "away_ga_x": 1.62,
+   "total_n": 31,
+   "form6": "LLDWWD",
    "form6_pts": 8,
    "recent": [
-    {
-     "d": "2026-09-13",
-     "r": "21",
-     "side": "A",
-     "opp": "Malmö",
-     "gf": 1,
-     "ga": 4,
-     "res": "L"
-    },
     {
      "d": "2026-09-19",
      "r": "22",
@@ -963,6 +954,15 @@
      "gf": 2,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-03",
+     "r": "0",
+     "side": "A",
+     "opp": "Varbergs Bois",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
@@ -1782,6 +1782,32 @@
      "gf": 4,
      "ga": 1,
      "res": "W"
+    }
+   ]
+  },
+  "Varbergs Bois": {
+   "home_n": 1,
+   "home_gf": 1.0,
+   "home_ga": 1.0,
+   "away_n": 0,
+   "away_gf": null,
+   "away_ga": null,
+   "home_gf_x": 1.0,
+   "home_ga_x": 1.0,
+   "away_gf_x": null,
+   "away_ga_x": null,
+   "total_n": 1,
+   "form6": "D",
+   "form6_pts": 1,
+   "recent": [
+    {
+     "d": "2026-12-03",
+     "r": "0",
+     "side": "H",
+     "opp": "Örgryte",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   }

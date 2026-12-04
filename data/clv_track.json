@@ -1,32 +1,32 @@
 {
- "fetched": "2026-12-03 03:23 UTC",
+ "fetched": "2026-12-04 02:58 UTC",
  "since": "2026-11-23",
- "today": "2026-12-03",
- "data_last_date": "2026-11-30",
+ "today": "2026-12-04",
+ "data_last_date": "2026-12-02",
  "rule": {
   "market": "ou2.5",
   "sig": 0.06,
   "desc": "bet only when total-goals T moves >=0.06 toward one side, follow the move"
  },
  "all": {
-  "n": 914,
-  "hit": 0.5624,
-  "units": 45.75,
-  "roi": 0.0501,
-  "z_roi": 1.53,
+  "n": 924,
+  "hit": 0.5595,
+  "units": 42.24,
+  "roi": 0.0457,
+  "z_roi": 1.4,
   "clv_mean": 1.96,
-  "clv_pos": 0.5635,
-  "z_clv": 12.43
+  "clv_pos": 0.5649,
+  "z_clv": 12.58
  },
  "live": {
-  "n": 75,
-  "hit": 0.52,
-  "units": 1.18,
-  "roi": 0.0157,
-  "z_roi": 0.13,
-  "clv_mean": 1.66,
-  "clv_pos": 0.5467,
-  "z_clv": 3.29
+  "n": 85,
+  "hit": 0.4941,
+  "units": -2.33,
+  "roi": -0.0274,
+  "z_roi": -0.24,
+  "clv_mean": 1.78,
+  "clv_pos": 0.5647,
+  "z_clv": 3.81
  },
  "hist": {
   "n": 839,
@@ -39,24 +39,24 @@
   "z_clv": 11.99
  },
  "trade": {
-  "n": 426,
-  "hit": 0.615,
-  "units": 52.95,
-  "roi": 0.1243,
-  "z_roi": 2.71,
-  "clv_mean": 5.05,
-  "clv_pos": 0.9038,
-  "z_clv": 19.76
+  "n": 430,
+  "hit": 0.614,
+  "units": 53.53,
+  "roi": 0.1245,
+  "z_roi": 2.72,
+  "clv_mean": 5.06,
+  "clv_pos": 0.9047,
+  "z_clv": 19.96
  },
  "watch": {
-  "n": 488,
-  "hit": 0.5164,
-  "units": -7.2,
-  "roi": -0.0148,
-  "z_roi": -0.32,
-  "clv_mean": -0.74,
-  "clv_pos": 0.2664,
-  "z_clv": -10.49
+  "n": 494,
+  "hit": 0.5121,
+  "units": -11.29,
+  "roi": -0.0229,
+  "z_roi": -0.5,
+  "clv_mean": -0.73,
+  "clv_pos": 0.2692,
+  "z_clv": -10.41
  },
  "thresholds": {
   "watch_min": 0.06,
@@ -65,48 +65,48 @@
  "by_band": [
   {
    "band": "0.06~0.10",
-   "n": 303,
-   "hit": 0.5017,
-   "units": -12.81,
-   "roi": -0.0423,
-   "z_roi": -0.73,
-   "clv_mean": -1.43,
-   "clv_pos": 0.0462,
-   "z_clv": -24.75
+   "n": 308,
+   "hit": 0.4935,
+   "units": -17.81,
+   "roi": -0.0578,
+   "z_roi": -1.0,
+   "clv_mean": -1.4,
+   "clv_pos": 0.0519,
+   "z_clv": -23.99
   },
   {
    "band": "0.10~0.15",
-   "n": 185,
-   "hit": 0.5405,
-   "units": 5.61,
-   "roi": 0.0303,
-   "z_roi": 0.4,
+   "n": 186,
+   "hit": 0.543,
+   "units": 6.52,
+   "roi": 0.0351,
+   "z_roi": 0.47,
    "clv_mean": 0.37,
-   "clv_pos": 0.627,
-   "z_clv": 3.01
+   "clv_pos": 0.629,
+   "z_clv": 3.03
   },
   {
    "band": "0.15~9.99",
-   "n": 426,
-   "hit": 0.615,
-   "units": 52.95,
-   "roi": 0.1243,
-   "z_roi": 2.71,
-   "clv_mean": 5.05,
-   "clv_pos": 0.9038,
-   "z_clv": 19.76
+   "n": 430,
+   "hit": 0.614,
+   "units": 53.53,
+   "roi": 0.1245,
+   "z_roi": 2.72,
+   "clv_mean": 5.06,
+   "clv_pos": 0.9047,
+   "z_clv": 19.96
   }
  ],
  "by_league": {
   "EPL": {
-   "n": 83,
-   "hit": 0.5301,
-   "units": 4.65,
-   "roi": 0.056,
-   "z_roi": 0.48,
-   "clv_mean": 2.17,
-   "clv_pos": 0.5904,
-   "z_clv": 4.41
+   "n": 88,
+   "hit": 0.5227,
+   "units": 3.94,
+   "roi": 0.0448,
+   "z_roi": 0.4,
+   "clv_mean": 2.11,
+   "clv_pos": 0.5909,
+   "z_clv": 4.51
   },
   "ITA": {
    "n": 99,
@@ -119,14 +119,14 @@
    "z_clv": 6.56
   },
   "ESP": {
-   "n": 108,
-   "hit": 0.4907,
-   "units": -13.74,
-   "roi": -0.1272,
-   "z_roi": -1.39,
-   "clv_mean": 2.07,
-   "clv_pos": 0.5463,
-   "z_clv": 5.14
+   "n": 109,
+   "hit": 0.4862,
+   "units": -14.74,
+   "roi": -0.1352,
+   "z_roi": -1.48,
+   "clv_mean": 2.06,
+   "clv_pos": 0.5505,
+   "z_clv": 5.18
   },
   "FRA1": {
    "n": 83,
@@ -199,14 +199,14 @@
    "z_clv": 3.9
   },
   "SCO": {
-   "n": 57,
-   "hit": 0.5614,
-   "units": 3.03,
-   "roi": 0.0532,
-   "z_roi": 0.41,
-   "clv_mean": 1.47,
-   "clv_pos": 0.4912,
-   "z_clv": 3.1
+   "n": 61,
+   "hit": 0.541,
+   "units": 1.23,
+   "roi": 0.0202,
+   "z_roi": 0.16,
+   "clv_mean": 1.71,
+   "clv_pos": 0.5082,
+   "z_clv": 3.53
   }
  },
  "today_signals": [],
@@ -214,10 +214,10 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "437",
+  "remaining": "411",
   "n_sig": 0,
   "signals": [],
-  "snap_n": 166,
+  "snap_n": 175,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"
