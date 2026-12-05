@@ -1,7 +1,7 @@
 {
  "league": "西甲",
  "season": "2026-2027",
- "ft": 142,
+ "ft": 143,
  "teams": {
   "Sevilla": {
    "home_n": 7,
@@ -218,29 +218,20 @@
    ]
   },
   "Deportivo Alavés": {
-   "home_n": 7,
+   "home_n": 8,
    "home_gf": 2.0,
-   "home_ga": 1.0,
+   "home_ga": 1.12,
    "away_n": 7,
    "away_gf": 0.86,
    "away_ga": 1.71,
-   "home_gf_x": 1.5,
-   "home_ga_x": 0.83,
+   "home_gf_x": 1.57,
+   "home_ga_x": 1.0,
    "away_gf_x": 0.83,
    "away_ga_x": 1.0,
-   "total_n": 14,
-   "form6": "LDLDWW",
-   "form6_pts": 8,
+   "total_n": 15,
+   "form6": "DLDWWD",
+   "form6_pts": 9,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "5",
-     "side": "A",
-     "opp": "Racing de Santander",
-     "gf": 1,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-09-15",
      "r": "6",
@@ -321,6 +312,15 @@
      "gf": 2,
      "ga": 1,
      "res": "W"
+    },
+    {
+     "d": "2026-12-04",
+     "r": "15",
+     "side": "H",
+     "opp": "Espanyol",
+     "gf": 2,
+     "ga": 2,
+     "res": "D"
     }
    ]
   },
@@ -435,26 +435,17 @@
    "home_n": 7,
    "home_gf": 0.86,
    "home_ga": 1.0,
-   "away_n": 7,
-   "away_gf": 1.14,
-   "away_ga": 1.0,
+   "away_n": 8,
+   "away_gf": 1.25,
+   "away_ga": 1.12,
    "home_gf_x": 0.86,
    "home_ga_x": 1.0,
-   "away_gf_x": 1.14,
-   "away_ga_x": 1.0,
-   "total_n": 14,
-   "form6": "LLWDWD",
-   "form6_pts": 8,
+   "away_gf_x": 1.25,
+   "away_ga_x": 1.12,
+   "total_n": 15,
+   "form6": "LWDWDD",
+   "form6_pts": 9,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "5",
-     "side": "A",
-     "opp": "Osasuna",
-     "gf": 2,
-     "ga": 0,
-     "res": "W"
-    },
     {
      "d": "2026-09-15",
      "r": "6",
@@ -534,6 +525,15 @@
      "opp": "Getafe",
      "gf": 0,
      "ga": 0,
+     "res": "D"
+    },
+    {
+     "d": "2026-12-04",
+     "r": "15",
+     "side": "A",
+     "opp": "Deportivo Alavés",
+     "gf": 2,
+     "ga": 2,
      "res": "D"
     }
    ]

@@ -1,10 +1,10 @@
 {
- "fetched": "2026-12-04 02:57 UTC",
+ "fetched": "2026-12-05 02:23 UTC",
  "season": "2627",
  "sources": {
   "英超_2627": {
    "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-   "n": 129
+   "n": 130
   },
   "意甲_2627": {
    "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
@@ -2729,6 +2729,27 @@
    "cb365u": 2.38,
    "cavgo": 1.54,
    "cavgu": 2.39
+  },
+  {
+   "lg": "英超",
+   "season": "2627",
+   "date": "2026-12-03",
+   "home": "Tottenham",
+   "away": "Fulham",
+   "ft": [
+    "1",
+    "1"
+   ],
+   "line": 2.5,
+   "src": "football-data",
+   "b365o": 1.73,
+   "b365u": 2.1,
+   "avgo": 1.73,
+   "avgu": 2.03,
+   "cb365o": 2.0,
+   "cb365u": 1.8,
+   "cavgo": 1.98,
+   "cavgu": 1.77
   },
   {
    "lg": "意甲",

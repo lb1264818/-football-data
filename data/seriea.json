@@ -1,7 +1,7 @@
 {
  "league": "意甲",
  "season": "2026-2027",
- "ft": 130,
+ "ft": 131,
  "teams": {
   "Udinese": {
    "home_n": 7,
@@ -1719,26 +1719,17 @@
    "home_n": 7,
    "home_gf": 3.0,
    "home_ga": 0.71,
-   "away_n": 6,
-   "away_gf": 3.17,
+   "away_n": 7,
+   "away_gf": 2.71,
    "away_ga": 1.0,
    "home_gf_x": 2.25,
    "home_ga_x": 0.75,
-   "away_gf_x": 1.67,
+   "away_gf_x": 1.25,
    "away_ga_x": 1.0,
-   "total_n": 13,
-   "form6": "DWWWWW",
-   "form6_pts": 16,
+   "total_n": 14,
+   "form6": "WWWWWL",
+   "form6_pts": 15,
    "recent": [
-    {
-     "d": "2026-09-14",
-     "r": "4",
-     "side": "A",
-     "opp": "Torino",
-     "gf": 2,
-     "ga": 0,
-     "res": "W"
-    },
     {
      "d": "2026-09-19",
      "r": "5",
@@ -1819,6 +1810,15 @@
      "gf": 4,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-04",
+     "r": "14",
+     "side": "A",
+     "opp": "Bologna",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
     }
    ]
   },
@@ -1930,29 +1930,20 @@
    ]
   },
   "Bologna": {
-   "home_n": 6,
-   "home_gf": 1.17,
-   "home_ga": 1.5,
+   "home_n": 7,
+   "home_gf": 1.14,
+   "home_ga": 1.29,
    "away_n": 7,
    "away_gf": 1.43,
    "away_ga": 0.86,
-   "home_gf_x": 1.17,
-   "home_ga_x": 1.5,
+   "home_gf_x": 1.14,
+   "home_ga_x": 1.29,
    "away_gf_x": 1.0,
    "away_ga_x": 0.67,
-   "total_n": 13,
-   "form6": "WWWWDD",
+   "total_n": 14,
+   "form6": "WWWDDW",
    "form6_pts": 14,
    "recent": [
-    {
-     "d": "2026-09-13",
-     "r": "4",
-     "side": "A",
-     "opp": "Napoli",
-     "gf": 0,
-     "ga": 1,
-     "res": "L"
-    },
     {
      "d": "2026-09-19",
      "r": "5",
@@ -2033,6 +2024,15 @@
      "gf": 0,
      "ga": 0,
      "res": "D"
+    },
+    {
+     "d": "2026-12-04",
+     "r": "14",
+     "side": "H",
+     "opp": "Roma",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
     }
    ]
   },

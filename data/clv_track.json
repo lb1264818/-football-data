@@ -1,32 +1,32 @@
 {
- "fetched": "2026-12-04 02:58 UTC",
+ "fetched": "2026-12-05 02:24 UTC",
  "since": "2026-11-23",
- "today": "2026-12-04",
- "data_last_date": "2026-12-02",
+ "today": "2026-12-05",
+ "data_last_date": "2026-12-03",
  "rule": {
   "market": "ou2.5",
   "sig": 0.06,
   "desc": "bet only when total-goals T moves >=0.06 toward one side, follow the move"
  },
  "all": {
-  "n": 924,
-  "hit": 0.5595,
-  "units": 42.24,
-  "roi": 0.0457,
-  "z_roi": 1.4,
-  "clv_mean": 1.96,
-  "clv_pos": 0.5649,
-  "z_clv": 12.58
+  "n": 925,
+  "hit": 0.56,
+  "units": 43.34,
+  "roi": 0.0469,
+  "z_roi": 1.44,
+  "clv_mean": 1.97,
+  "clv_pos": 0.5654,
+  "z_clv": 12.63
  },
  "live": {
-  "n": 85,
-  "hit": 0.4941,
-  "units": -2.33,
-  "roi": -0.0274,
-  "z_roi": -0.24,
-  "clv_mean": 1.78,
-  "clv_pos": 0.5647,
-  "z_clv": 3.81
+  "n": 86,
+  "hit": 0.5,
+  "units": -1.23,
+  "roi": -0.0143,
+  "z_roi": -0.13,
+  "clv_mean": 1.89,
+  "clv_pos": 0.5698,
+  "z_clv": 3.98
  },
  "hist": {
   "n": 839,
@@ -39,14 +39,14 @@
   "z_clv": 11.99
  },
  "trade": {
-  "n": 430,
-  "hit": 0.614,
-  "units": 53.53,
-  "roi": 0.1245,
-  "z_roi": 2.72,
-  "clv_mean": 5.06,
-  "clv_pos": 0.9047,
-  "z_clv": 19.96
+  "n": 431,
+  "hit": 0.6148,
+  "units": 54.63,
+  "roi": 0.1268,
+  "z_roi": 2.77,
+  "clv_mean": 5.08,
+  "clv_pos": 0.9049,
+  "z_clv": 20.03
  },
  "watch": {
   "n": 494,
@@ -87,26 +87,26 @@
   },
   {
    "band": "0.15~9.99",
-   "n": 430,
-   "hit": 0.614,
-   "units": 53.53,
-   "roi": 0.1245,
-   "z_roi": 2.72,
-   "clv_mean": 5.06,
-   "clv_pos": 0.9047,
-   "z_clv": 19.96
+   "n": 431,
+   "hit": 0.6148,
+   "units": 54.63,
+   "roi": 0.1268,
+   "z_roi": 2.77,
+   "clv_mean": 5.08,
+   "clv_pos": 0.9049,
+   "z_clv": 20.03
   }
  ],
  "by_league": {
   "EPL": {
-   "n": 88,
-   "hit": 0.5227,
-   "units": 3.94,
-   "roi": 0.0448,
-   "z_roi": 0.4,
-   "clv_mean": 2.11,
-   "clv_pos": 0.5909,
-   "z_clv": 4.51
+   "n": 89,
+   "hit": 0.5281,
+   "units": 5.04,
+   "roi": 0.0566,
+   "z_roi": 0.51,
+   "clv_mean": 2.2,
+   "clv_pos": 0.5955,
+   "z_clv": 4.66
   },
   "ITA": {
    "n": 99,
@@ -214,10 +214,23 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "411",
-  "n_sig": 0,
-  "signals": [],
-  "snap_n": 175,
+  "remaining": "385",
+  "n_sig": 1,
+  "signals": [
+   {
+    "lg": "GER2",
+    "h": "Hannover 96",
+    "a": "Hertha Berlin",
+    "start": "2026-12-05T19:30:00Z",
+    "dT": -0.1856,
+    "pick": "UNDER",
+    "line": 2.5,
+    "odds": 2.19,
+    "book": "onexbet",
+    "hours_to_ko": 17.1
+   }
+  ],
+  "snap_n": 165,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"

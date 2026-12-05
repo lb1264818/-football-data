@@ -1,6 +1,6 @@
 {
  "since": "2026-11-23",
- "updated": "2026-12-04 02:58 UTC",
+ "updated": "2026-12-05 02:24 UTC",
  "entries": {
   "EPL|2026-08-22|Hull|Man United": {
    "lg": "EPL",
@@ -20329,6 +20329,28 @@
    "won": false,
    "units": -1.0,
    "clv_pct": -0.63
+  },
+  "EPL|2026-12-03|Tottenham|Fulham": {
+   "lg": "EPL",
+   "d": "2026-12-03",
+   "h": "Tottenham",
+   "a": "Fulham",
+   "dT": -0.3066,
+   "pick": "UNDER",
+   "odds": 2.1,
+   "fair_close": 0.47368421052631576,
+   "closing_line": 2.569,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-05",
+   "ft": [
+    1,
+    1
+   ],
+   "tot": 2,
+   "won": true,
+   "units": 1.1,
+   "clv_pct": 10.53
   }
  }
 }

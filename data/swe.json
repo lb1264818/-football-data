@@ -959,7 +959,7 @@
      "d": "2026-12-03",
      "r": "0",
      "side": "A",
-     "opp": "Varbergs Bois",
+     "opp": "Varberg",
      "gf": 1,
      "ga": 1,
      "res": "D"
@@ -1751,19 +1751,19 @@
    ]
   },
   "Varberg": {
-   "home_n": 1,
-   "home_gf": 4.0,
+   "home_n": 2,
+   "home_gf": 2.5,
    "home_ga": 1.0,
    "away_n": 1,
    "away_gf": 2.0,
    "away_ga": 0.0,
-   "home_gf_x": null,
-   "home_ga_x": null,
+   "home_gf_x": 1.0,
+   "home_ga_x": 1.0,
    "away_gf_x": 2.0,
    "away_ga_x": 0.0,
-   "total_n": 2,
-   "form6": "WW",
-   "form6_pts": 6,
+   "total_n": 3,
+   "form6": "WWD",
+   "form6_pts": 7,
    "recent": [
     {
      "d": "2026-11-21",
@@ -1782,24 +1782,7 @@
      "gf": 4,
      "ga": 1,
      "res": "W"
-    }
-   ]
-  },
-  "Varbergs Bois": {
-   "home_n": 1,
-   "home_gf": 1.0,
-   "home_ga": 1.0,
-   "away_n": 0,
-   "away_gf": null,
-   "away_ga": null,
-   "home_gf_x": 1.0,
-   "home_ga_x": 1.0,
-   "away_gf_x": null,
-   "away_ga_x": null,
-   "total_n": 1,
-   "form6": "D",
-   "form6_pts": 1,
-   "recent": [
+    },
     {
      "d": "2026-12-03",
      "r": "0",
