@@ -1,7 +1,7 @@
 {
  "league": "英超",
  "season": "2026-2027",
- "ft": 130,
+ "ft": 137,
  "teams": {
   "Arsenal": {
    "home_n": 6,
@@ -114,26 +114,17 @@
    "home_n": 7,
    "home_gf": 1.71,
    "home_ga": 1.57,
-   "away_n": 6,
-   "away_gf": 0.5,
-   "away_ga": 2.17,
+   "away_n": 7,
+   "away_gf": 0.57,
+   "away_ga": 2.29,
    "home_gf_x": 1.6,
    "home_ga_x": 1.0,
-   "away_gf_x": 0.5,
-   "away_ga_x": 2.17,
-   "total_n": 13,
-   "form6": "LWLWLW",
+   "away_gf_x": 0.57,
+   "away_ga_x": 2.29,
+   "total_n": 14,
+   "form6": "WLWLWL",
    "form6_pts": 9,
    "recent": [
-    {
-     "d": "2026-09-13",
-     "r": "4",
-     "side": "H",
-     "opp": "Brighton and Hove Albion",
-     "gf": 0,
-     "ga": 5,
-     "res": "L"
-    },
     {
      "d": "2026-09-19",
      "r": "5",
@@ -214,6 +205,15 @@
      "gf": 2,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "A",
+     "opp": "Manchester United",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
     }
    ]
   },
@@ -221,26 +221,17 @@
    "home_n": 7,
    "home_gf": 1.43,
    "home_ga": 0.86,
-   "away_n": 6,
-   "away_gf": 1.17,
-   "away_ga": 1.33,
+   "away_n": 7,
+   "away_gf": 1.29,
+   "away_ga": 1.14,
    "home_gf_x": 1.43,
    "home_ga_x": 0.86,
-   "away_gf_x": 1.17,
-   "away_ga_x": 1.33,
-   "total_n": 13,
-   "form6": "DDLWWD",
-   "form6_pts": 9,
+   "away_gf_x": 1.29,
+   "away_ga_x": 1.14,
+   "total_n": 14,
+   "form6": "DLWWDW",
+   "form6_pts": 11,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "A",
-     "opp": "Chelsea",
-     "gf": 2,
-     "ga": 2,
-     "res": "D"
-    },
     {
      "d": "2026-09-19",
      "r": "5",
@@ -321,33 +312,33 @@
      "gf": 1,
      "ga": 1,
      "res": "D"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "A",
+     "opp": "Bournemouth",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
     }
    ]
   },
   "Manchester United": {
-   "home_n": 6,
-   "home_gf": 1.67,
-   "home_ga": 2.5,
+   "home_n": 7,
+   "home_gf": 1.86,
+   "home_ga": 2.29,
    "away_n": 7,
    "away_gf": 0.71,
    "away_ga": 2.0,
-   "home_gf_x": 0.33,
-   "home_ga_x": 1.67,
+   "home_gf_x": 1.0,
+   "home_ga_x": 1.5,
    "away_gf_x": 0.83,
    "away_ga_x": 1.67,
-   "total_n": 13,
-   "form6": "LLDLLL",
-   "form6_pts": 1,
+   "total_n": 14,
+   "form6": "LDLLLW",
+   "form6_pts": 4,
    "recent": [
-    {
-     "d": "2026-09-13",
-     "r": "4",
-     "side": "H",
-     "opp": "Manchester City",
-     "gf": 0,
-     "ga": 1,
-     "res": "L"
-    },
     {
      "d": "2026-09-20",
      "r": "5",
@@ -428,6 +419,15 @@
      "gf": 1,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "H",
+     "opp": "Coventry City",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
     }
    ]
   },
@@ -542,26 +542,17 @@
    "home_n": 6,
    "home_gf": 1.5,
    "home_ga": 2.67,
-   "away_n": 7,
-   "away_gf": 0.86,
-   "away_ga": 2.29,
+   "away_n": 8,
+   "away_gf": 1.12,
+   "away_ga": 2.38,
    "home_gf_x": 1.6,
    "home_ga_x": 2.4,
-   "away_gf_x": 1.0,
-   "away_ga_x": 1.83,
-   "total_n": 13,
-   "form6": "LLLLLL",
-   "form6_pts": 0,
+   "away_gf_x": 1.29,
+   "away_ga_x": 2.0,
+   "total_n": 14,
+   "form6": "LLLLLD",
+   "form6_pts": 1,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "H",
-     "opp": "Ipswich Town",
-     "gf": 2,
-     "ga": 3,
-     "res": "L"
-    },
     {
      "d": "2026-09-20",
      "r": "5",
@@ -642,6 +633,15 @@
      "gf": 1,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "A",
+     "opp": "Aston Villa",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
     }
    ]
   },
@@ -649,26 +649,17 @@
    "home_n": 6,
    "home_gf": 1.33,
    "home_ga": 1.5,
-   "away_n": 7,
-   "away_gf": 1.29,
-   "away_ga": 2.43,
+   "away_n": 8,
+   "away_gf": 1.25,
+   "away_ga": 2.38,
    "home_gf_x": 1.33,
    "home_ga_x": 1.5,
-   "away_gf_x": 1.17,
+   "away_gf_x": 1.14,
    "away_ga_x": 2.0,
-   "total_n": 13,
-   "form6": "DDLLDL",
-   "form6_pts": 3,
+   "total_n": 14,
+   "form6": "DLLDLL",
+   "form6_pts": 2,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "A",
-     "opp": "Crystal Palace",
-     "gf": 3,
-     "ga": 2,
-     "res": "W"
-    },
     {
      "d": "2026-09-19",
      "r": "5",
@@ -747,6 +738,15 @@
      "side": "A",
      "opp": "Coventry City",
      "gf": 0,
+     "ga": 2,
+     "res": "L"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "A",
+     "opp": "Leeds United",
+     "gf": 1,
      "ga": 2,
      "res": "L"
     }
@@ -860,29 +860,20 @@
    ]
   },
   "Nottingham Forest": {
-   "home_n": 6,
-   "home_gf": 1.0,
-   "home_ga": 1.0,
+   "home_n": 7,
+   "home_gf": 0.86,
+   "home_ga": 0.86,
    "away_n": 7,
    "away_gf": 1.0,
    "away_ga": 1.71,
-   "home_gf_x": 1.0,
-   "home_ga_x": 1.0,
+   "home_gf_x": 0.86,
+   "home_ga_x": 0.86,
    "away_gf_x": 1.0,
    "away_ga_x": 1.71,
-   "total_n": 13,
-   "form6": "DLWLWD",
+   "total_n": 14,
+   "form6": "LWLWDD",
    "form6_pts": 8,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "A",
-     "opp": "Aston Villa",
-     "gf": 2,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-09-19",
      "r": "5",
@@ -963,33 +954,33 @@
      "gf": 1,
      "ga": 1,
      "res": "D"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "H",
+     "opp": "Brighton and Hove Albion",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
     }
    ]
   },
   "Leeds United": {
-   "home_n": 6,
-   "home_gf": 1.67,
-   "home_ga": 0.5,
+   "home_n": 7,
+   "home_gf": 1.71,
+   "home_ga": 0.57,
    "away_n": 7,
    "away_gf": 1.0,
    "away_ga": 1.14,
-   "home_gf_x": 1.2,
-   "home_ga_x": 0.4,
+   "home_gf_x": 1.33,
+   "home_ga_x": 0.5,
    "away_gf_x": 0.5,
    "away_ga_x": 1.17,
-   "total_n": 13,
-   "form6": "DLWWWL",
-   "form6_pts": 10,
+   "total_n": 14,
+   "form6": "LWWWLW",
+   "form6_pts": 12,
    "recent": [
-    {
-     "d": "2026-09-14",
-     "r": "4",
-     "side": "H",
-     "opp": "Newcastle United",
-     "gf": 4,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-09-20",
      "r": "5",
@@ -1070,33 +1061,33 @@
      "gf": 0,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "H",
+     "opp": "Ipswich Town",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
     }
    ]
   },
   "Brentford": {
-   "home_n": 7,
-   "home_gf": 2.14,
-   "home_ga": 0.57,
+   "home_n": 8,
+   "home_gf": 2.0,
+   "home_ga": 0.62,
    "away_n": 6,
    "away_gf": 1.67,
    "away_ga": 1.33,
-   "home_gf_x": 1.83,
-   "home_ga_x": 0.67,
+   "home_gf_x": 1.71,
+   "home_ga_x": 0.71,
    "away_gf_x": 1.2,
    "away_ga_x": 1.6,
-   "total_n": 13,
-   "form6": "DWLWWD",
+   "total_n": 14,
+   "form6": "WLWWDD",
    "form6_pts": 11,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "A",
-     "opp": "Bournemouth",
-     "gf": 2,
-     "ga": 2,
-     "res": "D"
-    },
     {
      "d": "2026-09-18",
      "r": "5",
@@ -1174,6 +1165,15 @@
      "r": "13",
      "side": "H",
      "opp": "Arsenal",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "H",
+     "opp": "Manchester City",
      "gf": 1,
      "ga": 1,
      "res": "D"
@@ -1291,26 +1291,17 @@
    "home_n": 7,
    "home_gf": 2.0,
    "home_ga": 1.14,
-   "away_n": 6,
-   "away_gf": 2.0,
-   "away_ga": 1.33,
+   "away_n": 7,
+   "away_gf": 1.86,
+   "away_ga": 1.29,
    "home_gf_x": 1.5,
    "home_ga_x": 0.83,
-   "away_gf_x": 1.6,
-   "away_ga_x": 1.4,
-   "total_n": 13,
-   "form6": "LLLDDW",
-   "form6_pts": 5,
+   "away_gf_x": 1.5,
+   "away_ga_x": 1.33,
+   "total_n": 14,
+   "form6": "LLDDWD",
+   "form6_pts": 6,
    "recent": [
-    {
-     "d": "2026-09-13",
-     "r": "4",
-     "side": "A",
-     "opp": "Manchester United",
-     "gf": 1,
-     "ga": 0,
-     "res": "W"
-    },
     {
      "d": "2026-09-20",
      "r": "5",
@@ -1391,33 +1382,33 @@
      "gf": 2,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "A",
+     "opp": "Brentford",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
   "Bournemouth": {
-   "home_n": 7,
-   "home_gf": 1.29,
-   "home_ga": 0.57,
+   "home_n": 8,
+   "home_gf": 1.12,
+   "home_ga": 0.75,
    "away_n": 6,
    "away_gf": 1.83,
    "away_ga": 1.83,
-   "home_gf_x": 1.29,
-   "home_ga_x": 0.57,
+   "home_gf_x": 1.12,
+   "home_ga_x": 0.75,
    "away_gf_x": 2.0,
    "away_ga_x": 1.2,
-   "total_n": 13,
-   "form6": "WWWWWD",
-   "form6_pts": 16,
+   "total_n": 14,
+   "form6": "WWWWDL",
+   "form6_pts": 13,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "H",
-     "opp": "Brentford",
-     "gf": 2,
-     "ga": 2,
-     "res": "D"
-    },
     {
      "d": "2026-09-20",
      "r": "5",
@@ -1498,6 +1489,15 @@
      "gf": 0,
      "ga": 0,
      "res": "D"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "H",
+     "opp": "Hull City",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
     }
    ]
   },
@@ -1505,26 +1505,17 @@
    "home_n": 6,
    "home_gf": 2.5,
    "home_ga": 0.33,
-   "away_n": 7,
-   "away_gf": 1.57,
-   "away_ga": 1.14,
+   "away_n": 8,
+   "away_gf": 1.38,
+   "away_ga": 1.0,
    "home_gf_x": 1.5,
    "home_ga_x": 0.5,
-   "away_gf_x": 0.6,
-   "away_ga_x": 0.8,
-   "total_n": 13,
-   "form6": "LWWLLD",
-   "form6_pts": 7,
+   "away_gf_x": 0.5,
+   "away_ga_x": 0.67,
+   "total_n": 14,
+   "form6": "WWLLDD",
+   "form6_pts": 8,
    "recent": [
-    {
-     "d": "2026-09-13",
-     "r": "4",
-     "side": "A",
-     "opp": "Coventry City",
-     "gf": 5,
-     "ga": 0,
-     "res": "W"
-    },
     {
      "d": "2026-09-19",
      "r": "5",
@@ -1605,33 +1596,33 @@
      "gf": 0,
      "ga": 0,
      "res": "D"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "A",
+     "opp": "Nottingham Forest",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
     }
    ]
   },
   "Aston Villa": {
-   "home_n": 7,
-   "home_gf": 1.14,
-   "home_ga": 1.14,
+   "home_n": 8,
+   "home_gf": 1.38,
+   "home_ga": 1.38,
    "away_n": 6,
    "away_gf": 1.67,
    "away_ga": 2.0,
-   "home_gf_x": 1.14,
-   "home_ga_x": 1.14,
+   "home_gf_x": 1.38,
+   "home_ga_x": 1.38,
    "away_gf_x": 1.5,
    "away_ga_x": 1.0,
-   "total_n": 13,
-   "form6": "WDDDDW",
-   "form6_pts": 10,
+   "total_n": 14,
+   "form6": "DDDDWD",
+   "form6_pts": 8,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "H",
-     "opp": "Nottingham Forest",
-     "gf": 1,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-09-19",
      "r": "5",
@@ -1712,6 +1703,15 @@
      "gf": 2,
      "ga": 1,
      "res": "W"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "H",
+     "opp": "Crystal Palace",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
     }
    ]
   },
@@ -1826,26 +1826,17 @@
    "home_n": 7,
    "home_gf": 1.43,
    "home_ga": 1.0,
-   "away_n": 6,
-   "away_gf": 1.83,
-   "away_ga": 0.83,
+   "away_n": 7,
+   "away_gf": 1.57,
+   "away_ga": 1.14,
    "home_gf_x": 1.0,
    "home_ga_x": 1.17,
-   "away_gf_x": 1.83,
-   "away_ga_x": 0.83,
-   "total_n": 13,
-   "form6": "WLWWDW",
-   "form6_pts": 13,
+   "away_gf_x": 1.57,
+   "away_ga_x": 1.14,
+   "total_n": 14,
+   "form6": "LWWDWL",
+   "form6_pts": 10,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "H",
-     "opp": "Fulham",
-     "gf": 0,
-     "ga": 0,
-     "res": "D"
-    },
     {
      "d": "2026-09-20",
      "r": "5",
@@ -1926,6 +1917,15 @@
      "gf": 2,
      "ga": 1,
      "res": "W"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "A",
+     "opp": "Chelsea",
+     "gf": 0,
+     "ga": 3,
+     "res": "L"
     }
    ]
   },
@@ -2037,29 +2037,20 @@
    ]
   },
   "Chelsea": {
-   "home_n": 7,
-   "home_gf": 2.29,
-   "home_ga": 1.86,
+   "home_n": 8,
+   "home_gf": 2.38,
+   "home_ga": 1.62,
    "away_n": 6,
    "away_gf": 1.33,
    "away_ga": 1.83,
-   "home_gf_x": 1.5,
-   "home_ga_x": 1.25,
+   "home_gf_x": 1.8,
+   "home_ga_x": 1.0,
    "away_gf_x": 1.33,
    "away_ga_x": 1.83,
-   "total_n": 13,
-   "form6": "LWLLLW",
-   "form6_pts": 6,
+   "total_n": 14,
+   "form6": "WLLLWW",
+   "form6_pts": 9,
    "recent": [
-    {
-     "d": "2026-09-12",
-     "r": "4",
-     "side": "H",
-     "opp": "Hull City",
-     "gf": 2,
-     "ga": 2,
-     "res": "D"
-    },
     {
      "d": "2026-09-18",
      "r": "5",
@@ -2139,6 +2130,15 @@
      "opp": "Crystal Palace",
      "gf": 2,
      "ga": 1,
+     "res": "W"
+    },
+    {
+     "d": "2026-12-05",
+     "r": "14",
+     "side": "H",
+     "opp": "Liverpool",
+     "gf": 3,
+     "ga": 0,
      "res": "W"
     }
    ]
