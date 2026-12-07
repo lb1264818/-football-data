@@ -1,7 +1,7 @@
 {
  "league": "瑞超",
  "season": "2026",
- "ft": 243,
+ "ft": 244,
  "teams": {
   "Degerfors": {
    "home_n": 15,
@@ -860,29 +860,20 @@
    ]
   },
   "Örgryte": {
-   "home_n": 15,
-   "home_gf": 1.67,
-   "home_ga": 1.73,
+   "home_n": 16,
+   "home_gf": 1.75,
+   "home_ga": 1.69,
    "away_n": 16,
    "away_gf": 0.88,
    "away_ga": 2.31,
-   "home_gf_x": 1.17,
-   "home_ga_x": 1.42,
+   "home_gf_x": 1.31,
+   "home_ga_x": 1.38,
    "away_gf_x": 0.92,
    "away_ga_x": 1.62,
-   "total_n": 31,
-   "form6": "LLDWWD",
-   "form6_pts": 8,
+   "total_n": 32,
+   "form6": "LDWWDW",
+   "form6_pts": 11,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "22",
-     "side": "H",
-     "opp": "Sirius",
-     "gf": 1,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-11",
      "r": "23",
@@ -963,6 +954,15 @@
      "gf": 1,
      "ga": 1,
      "res": "D"
+    },
+    {
+     "d": "2026-12-06",
+     "r": "0",
+     "side": "H",
+     "opp": "Varberg",
+     "gf": 3,
+     "ga": 1,
+     "res": "W"
     }
    ]
   },
@@ -1754,15 +1754,15 @@
    "home_n": 2,
    "home_gf": 2.5,
    "home_ga": 1.0,
-   "away_n": 1,
-   "away_gf": 2.0,
-   "away_ga": 0.0,
+   "away_n": 2,
+   "away_gf": 1.5,
+   "away_ga": 1.5,
    "home_gf_x": 1.0,
    "home_ga_x": 1.0,
-   "away_gf_x": 2.0,
-   "away_ga_x": 0.0,
-   "total_n": 3,
-   "form6": "WWD",
+   "away_gf_x": 1.5,
+   "away_ga_x": 1.5,
+   "total_n": 4,
+   "form6": "WWDL",
    "form6_pts": 7,
    "recent": [
     {
@@ -1791,6 +1791,15 @@
      "gf": 1,
      "ga": 1,
      "res": "D"
+    },
+    {
+     "d": "2026-12-06",
+     "r": "0",
+     "side": "A",
+     "opp": "Örgryte",
+     "gf": 1,
+     "ga": 3,
+     "res": "L"
     }
    ]
   }
