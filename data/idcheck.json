@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07 02:09 UTC",
+ "fetched": "2026-12-08 02:14 UTC",
  "ts": {
   "日职": {
    "found": true,
@@ -196,50 +196,50 @@
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 117,
-   "last": "Magdeburg"
+   "rows": 126,
+   "last": "Wolfsburg"
   },
   "N1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 126,
-   "last": "Nijmegen"
+   "rows": 134,
+   "last": "Go Ahead Eagles"
   },
   "D1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 99,
-   "last": "Dortmund"
+   "rows": 108,
+   "last": "Elversberg"
   },
   "E1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 216,
-   "last": "Swansea"
+   "rows": 228,
+   "last": "Burnley"
   },
   "P1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 107,
-   "last": "Casa Pia"
+   "rows": 116,
+   "last": "Alverca"
   },
   "SC0": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 95,
-   "last": "St Johnstone"
+   "rows": 101,
+   "last": "Hibernian"
   },
   "F1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 108,
-   "last": "Lyon"
+   "rows": 117,
+   "last": "Marseille"
   }
  },
  "errors": []

@@ -1,7 +1,7 @@
 {
  "league": "法乙",
  "season": "2026-2027",
- "ft": 125,
+ "ft": 126,
  "teams": {
   "Montpellier": {
    "home_n": 7,
@@ -542,26 +542,17 @@
    "home_n": 7,
    "home_gf": 2.14,
    "home_ga": 1.43,
-   "away_n": 6,
-   "away_gf": 1.5,
-   "away_ga": 1.0,
+   "away_n": 7,
+   "away_gf": 1.43,
+   "away_ga": 0.86,
    "home_gf_x": 1.83,
    "home_ga_x": 1.33,
    "away_gf_x": 1.0,
-   "away_ga_x": 1.0,
-   "total_n": 13,
-   "form6": "DWDWLL",
-   "form6_pts": 8,
+   "away_ga_x": 0.83,
+   "total_n": 14,
+   "form6": "WDWLLW",
+   "form6_pts": 10,
    "recent": [
-    {
-     "d": "2026-08-29",
-     "r": "4",
-     "side": "A",
-     "opp": "Red Star",
-     "gf": 4,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-09-05",
      "r": "5",
@@ -642,6 +633,15 @@
      "gf": 0,
      "ga": 1,
      "res": "L"
+    },
+    {
+     "d": "2026-12-07",
+     "r": "14",
+     "side": "A",
+     "opp": "Rodez",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
     }
    ]
   },
@@ -1502,29 +1502,20 @@
    ]
   },
   "Rodez": {
-   "home_n": 6,
-   "home_gf": 1.5,
-   "home_ga": 1.83,
+   "home_n": 7,
+   "home_gf": 1.29,
+   "home_ga": 1.71,
    "away_n": 7,
    "away_gf": 1.57,
    "away_ga": 1.86,
-   "home_gf_x": 1.2,
-   "home_ga_x": 1.4,
+   "home_gf_x": 1.0,
+   "home_ga_x": 1.33,
    "away_gf_x": 1.0,
    "away_ga_x": 1.4,
-   "total_n": 13,
-   "form6": "LLWWLW",
+   "total_n": 14,
+   "form6": "LWWLWL",
    "form6_pts": 9,
    "recent": [
-    {
-     "d": "2026-08-28",
-     "r": "4",
-     "side": "H",
-     "opp": "Pau",
-     "gf": 2,
-     "ga": 2,
-     "res": "D"
-    },
     {
      "d": "2026-09-05",
      "r": "5",
@@ -1605,6 +1596,15 @@
      "gf": 3,
      "ga": 1,
      "res": "W"
+    },
+    {
+     "d": "2026-12-07",
+     "r": "14",
+     "side": "H",
+     "opp": "Stade de Reims",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
     }
    ]
   },
