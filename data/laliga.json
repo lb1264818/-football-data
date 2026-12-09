@@ -1,7 +1,7 @@
 {
  "league": "西甲",
  "season": "2026-2027",
- "ft": 152,
+ "ft": 151,
  "teams": {
   "Sevilla": {
    "home_n": 8,
@@ -111,20 +111,29 @@
    ]
   },
   "Rayo Vallecano": {
-   "home_n": 8,
-   "home_gf": 1.38,
-   "home_ga": 1.12,
+   "home_n": 7,
+   "home_gf": 1.57,
+   "home_ga": 1.29,
    "away_n": 7,
    "away_gf": 1.0,
    "away_ga": 2.0,
-   "home_gf_x": 1.38,
-   "home_ga_x": 1.12,
+   "home_gf_x": 1.57,
+   "home_ga_x": 1.29,
    "away_gf_x": 0.8,
    "away_ga_x": 1.0,
-   "total_n": 15,
+   "total_n": 14,
    "form6": "LWLLWW",
    "form6_pts": 9,
    "recent": [
+    {
+     "d": "2026-09-12",
+     "r": "5",
+     "side": "A",
+     "opp": "Real Madrid",
+     "gf": 1,
+     "ga": 4,
+     "res": "L"
+    },
     {
      "d": "2026-09-15",
      "r": "6",
@@ -141,15 +150,6 @@
      "opp": "Osasuna",
      "gf": 1,
      "ga": 1,
-     "res": "D"
-    },
-    {
-     "d": "2026-10-10",
-     "r": "8",
-     "side": "H",
-     "opp": "Athletic Bilbao",
-     "gf": 0,
-     "ga": 0,
      "res": "D"
     },
     {
@@ -1505,31 +1505,31 @@
    "home_n": 8,
    "home_gf": 1.5,
    "home_ga": 0.88,
-   "away_n": 7,
-   "away_gf": 1.14,
-   "away_ga": 1.29,
+   "away_n": 6,
+   "away_gf": 1.33,
+   "away_ga": 1.5,
    "home_gf_x": 1.14,
    "home_ga_x": 1.0,
-   "away_gf_x": 0.67,
-   "away_ga_x": 1.0,
-   "total_n": 15,
+   "away_gf_x": 0.8,
+   "away_ga_x": 1.2,
+   "total_n": 14,
    "form6": "WWDLWD",
    "form6_pts": 11,
    "recent": [
+    {
+     "d": "2026-09-12",
+     "r": "5",
+     "side": "H",
+     "opp": "Elche",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
+    },
     {
      "d": "2026-09-19",
      "r": "7",
      "side": "H",
      "opp": "Deportivo Alavés",
-     "gf": 0,
-     "ga": 0,
-     "res": "D"
-    },
-    {
-     "d": "2026-10-10",
-     "r": "8",
-     "side": "A",
-     "opp": "Rayo Vallecano",
      "gf": 0,
      "ga": 0,
      "res": "D"
