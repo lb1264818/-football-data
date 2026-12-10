@@ -1,62 +1,62 @@
 {
- "fetched": "2026-12-09 02:15 UTC",
+ "fetched": "2026-12-10 02:43 UTC",
  "since": "2026-11-23",
- "today": "2026-12-09",
- "data_last_date": "2026-12-07",
+ "today": "2026-12-10",
+ "data_last_date": "2026-12-09",
  "rule": {
   "market": "ou2.5",
   "sig": 0.06,
   "desc": "bet only when total-goals T moves >=0.06 toward one side, follow the move"
  },
  "all": {
-  "n": 990,
-  "hit": 0.5576,
-  "units": 48.13,
-  "roi": 0.0486,
-  "z_roi": 1.54,
-  "clv_mean": 2.03,
-  "clv_pos": 0.5646,
-  "z_clv": 13.09
+  "n": 999,
+  "hit": 0.5566,
+  "units": 46.89,
+  "roi": 0.0469,
+  "z_roi": 1.49,
+  "clv_mean": 2.02,
+  "clv_pos": 0.5626,
+  "z_clv": 13.11
  },
  "live": {
-  "n": 151,
-  "hit": 0.5099,
-  "units": 3.56,
-  "roi": 0.0236,
-  "z_roi": 0.27,
-  "clv_mean": 2.3,
-  "clv_pos": 0.5629,
-  "z_clv": 5.28
+  "n": 159,
+  "hit": 0.5094,
+  "units": 3.32,
+  "roi": 0.0209,
+  "z_roi": 0.25,
+  "clv_mean": 2.19,
+  "clv_pos": 0.5472,
+  "z_clv": 5.23
  },
  "hist": {
-  "n": 839,
-  "hit": 0.5662,
-  "units": 44.57,
-  "roi": 0.0531,
-  "z_roi": 1.56,
-  "clv_mean": 1.98,
-  "clv_pos": 0.565,
-  "z_clv": 11.99
+  "n": 840,
+  "hit": 0.5655,
+  "units": 43.57,
+  "roi": 0.0519,
+  "z_roi": 1.53,
+  "clv_mean": 1.99,
+  "clv_pos": 0.5655,
+  "z_clv": 12.02
  },
  "trade": {
-  "n": 458,
-  "hit": 0.6048,
-  "units": 52.23,
-  "roi": 0.114,
-  "z_roi": 2.55,
-  "clv_mean": 5.22,
-  "clv_pos": 0.9083,
-  "z_clv": 20.49
+  "n": 461,
+  "hit": 0.603,
+  "units": 51.03,
+  "roi": 0.1107,
+  "z_roi": 2.48,
+  "clv_mean": 5.21,
+  "clv_pos": 0.9089,
+  "z_clv": 20.59
  },
  "watch": {
-  "n": 532,
-  "hit": 0.5169,
-  "units": -4.1,
+  "n": 538,
+  "hit": 0.5167,
+  "units": -4.14,
   "roi": -0.0077,
   "z_roi": -0.17,
   "clv_mean": -0.72,
-  "clv_pos": 0.2688,
-  "z_clv": -10.56
+  "clv_pos": 0.2658,
+  "z_clv": -10.74
  },
  "thresholds": {
   "watch_min": 0.06,
@@ -65,14 +65,14 @@
  "by_band": [
   {
    "band": "0.06~0.10",
-   "n": 328,
-   "hit": 0.4939,
-   "units": -16.79,
-   "roi": -0.0512,
-   "z_roi": -0.91,
-   "clv_mean": -1.4,
-   "clv_pos": 0.0488,
-   "z_clv": -24.95
+   "n": 334,
+   "hit": 0.494,
+   "units": -16.83,
+   "roi": -0.0504,
+   "z_roi": -0.9,
+   "clv_mean": -1.39,
+   "clv_pos": 0.0479,
+   "z_clv": -25.25
   },
   {
    "band": "0.10~0.15",
@@ -87,14 +87,14 @@
   },
   {
    "band": "0.15~9.99",
-   "n": 458,
-   "hit": 0.6048,
-   "units": 52.23,
-   "roi": 0.114,
-   "z_roi": 2.55,
-   "clv_mean": 5.22,
-   "clv_pos": 0.9083,
-   "z_clv": 20.49
+   "n": 461,
+   "hit": 0.603,
+   "units": 51.03,
+   "roi": 0.1107,
+   "z_roi": 2.48,
+   "clv_mean": 5.21,
+   "clv_pos": 0.9089,
+   "z_clv": 20.59
   }
  ],
  "by_league": {
@@ -119,14 +119,14 @@
    "z_clv": 6.95
   },
   "ESP": {
-   "n": 117,
-   "hit": 0.4786,
-   "units": -17.11,
-   "roi": -0.1462,
-   "z_roi": -1.66,
-   "clv_mean": 2.35,
-   "clv_pos": 0.547,
-   "z_clv": 4.83
+   "n": 118,
+   "hit": 0.4746,
+   "units": -18.11,
+   "roi": -0.1535,
+   "z_roi": -1.75,
+   "clv_mean": 2.37,
+   "clv_pos": 0.5508,
+   "z_clv": 4.91
   },
   "FRA1": {
    "n": 88,
@@ -179,14 +179,14 @@
    "z_clv": 3.45
   },
   "ENG2": {
-   "n": 149,
-   "hit": 0.5638,
-   "units": 12.99,
-   "roi": 0.0872,
-   "z_roi": 1.08,
-   "clv_mean": 1.37,
-   "clv_pos": 0.4966,
-   "z_clv": 5.1
+   "n": 157,
+   "hit": 0.5605,
+   "units": 12.75,
+   "roi": 0.0812,
+   "z_roi": 1.03,
+   "clv_mean": 1.3,
+   "clv_pos": 0.4841,
+   "z_clv": 5.03
   },
   "POR": {
    "n": 75,
@@ -214,10 +214,10 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "281",
+  "remaining": "255",
   "n_sig": 0,
   "signals": [],
-  "snap_n": 143,
+  "snap_n": 151,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"

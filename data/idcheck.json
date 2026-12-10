@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09 02:16 UTC",
+ "fetched": "2026-12-10 02:44 UTC",
  "ts": {
   "日职": {
    "found": true,
@@ -217,8 +217,8 @@
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 228,
-   "last": "Burnley"
+   "rows": 240,
+   "last": "Southampton"
   },
   "P1": {
    "kind": "main",

@@ -1,6 +1,6 @@
 {
  "since": "2026-11-23",
- "updated": "2026-12-09 02:15 UTC",
+ "updated": "2026-12-10 02:43 UTC",
  "entries": {
   "EPL|2026-08-22|Hull|Man United": {
    "lg": "EPL",
@@ -21781,6 +21781,204 @@
    "won": false,
    "units": -1.0,
    "clv_pct": 3.32
+  },
+  "ESP|2026-10-10|Vallecano|Ath Bilbao": {
+   "lg": "ESP",
+   "d": "2026-10-10",
+   "h": "Vallecano",
+   "a": "Ath Bilbao",
+   "dT": -0.1915,
+   "pick": "UNDER",
+   "odds": 1.91,
+   "fair_close": 0.4516971279373368,
+   "closing_line": 2.483,
+   "tier": "trade",
+   "phase": "hist",
+   "logged": "2026-12-10",
+   "ft": [
+    0,
+    5
+   ],
+   "tot": 5,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": 4.73
+  },
+  "ENG2|2026-12-08|Blackburn|Norwich": {
+   "lg": "ENG2",
+   "d": "2026-12-08",
+   "h": "Blackburn",
+   "a": "Norwich",
+   "dT": -0.0877,
+   "pick": "UNDER",
+   "odds": 2.2,
+   "fair_close": 0.5483028720626633,
+   "closing_line": 2.875,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-10",
+   "ft": [
+    2,
+    2
+   ],
+   "tot": 4,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": -0.63
+  },
+  "ENG2|2026-12-08|Wrexham|Charlton": {
+   "lg": "ENG2",
+   "d": "2026-12-08",
+   "h": "Wrexham",
+   "a": "Charlton",
+   "dT": -0.164,
+   "pick": "UNDER",
+   "odds": 1.8,
+   "fair_close": 0.43152454780361754,
+   "closing_line": 2.405,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-10",
+   "ft": [
+    2,
+    0
+   ],
+   "tot": 2,
+   "won": true,
+   "units": 0.8,
+   "clv_pct": 2.33
+  },
+  "ENG2|2026-12-08|Birmingham|Watford": {
+   "lg": "ENG2",
+   "d": "2026-12-08",
+   "h": "Birmingham",
+   "a": "Watford",
+   "dT": -0.0877,
+   "pick": "UNDER",
+   "odds": 2.2,
+   "fair_close": 0.5483028720626633,
+   "closing_line": 2.875,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-10",
+   "ft": [
+    3,
+    3
+   ],
+   "tot": 6,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": -0.63
+  },
+  "ENG2|2026-12-08|West Ham|Middlesbrough": {
+   "lg": "ENG2",
+   "d": "2026-12-08",
+   "h": "West Ham",
+   "a": "Middlesbrough",
+   "dT": 0.0877,
+   "pick": "OVER",
+   "odds": 1.73,
+   "fair_close": 0.5684754521963824,
+   "closing_line": 2.963,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-10",
+   "ft": [
+    0,
+    2
+   ],
+   "tot": 2,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": -1.65
+  },
+  "ENG2|2026-12-09|Derby|Bristol City": {
+   "lg": "ENG2",
+   "d": "2026-12-09",
+   "h": "Derby",
+   "a": "Bristol City",
+   "dT": -0.1915,
+   "pick": "UNDER",
+   "odds": 1.91,
+   "fair_close": 0.4516971279373368,
+   "closing_line": 2.483,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-10",
+   "ft": [
+    3,
+    0
+   ],
+   "tot": 3,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": 4.73
+  },
+  "ENG2|2026-12-09|Lincoln|Stoke": {
+   "lg": "ENG2",
+   "d": "2026-12-09",
+   "h": "Lincoln",
+   "a": "Stoke",
+   "dT": -0.0778,
+   "pick": "UNDER",
+   "odds": 1.73,
+   "fair_close": 0.43152454780361754,
+   "closing_line": 2.405,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-10",
+   "ft": [
+    2,
+    0
+   ],
+   "tot": 2,
+   "won": true,
+   "units": 0.73,
+   "clv_pct": -1.65
+  },
+  "ENG2|2026-12-09|Preston|Portsmouth": {
+   "lg": "ENG2",
+   "d": "2026-12-09",
+   "h": "Preston",
+   "a": "Portsmouth",
+   "dT": -0.0778,
+   "pick": "UNDER",
+   "odds": 1.73,
+   "fair_close": 0.43152454780361754,
+   "closing_line": 2.405,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-10",
+   "ft": [
+    0,
+    1
+   ],
+   "tot": 1,
+   "won": true,
+   "units": 0.73,
+   "clv_pct": -1.65
+  },
+  "ENG2|2026-12-09|Southampton|Burnley": {
+   "lg": "ENG2",
+   "d": "2026-12-09",
+   "h": "Southampton",
+   "a": "Burnley",
+   "dT": -0.0841,
+   "pick": "UNDER",
+   "odds": 2.5,
+   "fair_close": 0.6025316455696202,
+   "closing_line": 3.117,
+   "tier": "watch",
+   "phase": "live",
+   "logged": "2026-12-10",
+   "ft": [
+    1,
+    1
+   ],
+   "tot": 2,
+   "won": true,
+   "units": 1.5,
+   "clv_pct": -0.63
   }
  }
 }
