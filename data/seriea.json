@@ -1,7 +1,7 @@
 {
  "league": "意甲",
  "season": "2026-2027",
- "ft": 141,
+ "ft": 144,
  "teams": {
   "Udinese": {
    "home_n": 8,
@@ -111,29 +111,20 @@
    ]
   },
   "Como": {
-   "home_n": 6,
-   "home_gf": 1.67,
-   "home_ga": 0.17,
+   "home_n": 7,
+   "home_gf": 1.71,
+   "home_ga": 0.29,
    "away_n": 8,
    "away_gf": 1.62,
    "away_ga": 1.38,
-   "home_gf_x": 1.67,
-   "home_ga_x": 0.17,
+   "home_gf_x": 1.71,
+   "home_ga_x": 0.29,
    "away_gf_x": 1.29,
    "away_ga_x": 1.43,
-   "total_n": 14,
-   "form6": "WWLWWL",
+   "total_n": 15,
+   "form6": "WLWWLW",
    "form6_pts": 12,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "5",
-     "side": "A",
-     "opp": "Frosinone",
-     "gf": 0,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-11",
      "r": "6",
@@ -214,6 +205,15 @@
      "gf": 0,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "15",
+     "side": "H",
+     "opp": "Bologna",
+     "gf": 2,
+     "ga": 1,
+     "res": "W"
     }
    ]
   },
@@ -753,29 +753,20 @@
    ]
   },
   "Cagliari": {
-   "home_n": 6,
-   "home_gf": 0.5,
-   "home_ga": 0.83,
+   "home_n": 7,
+   "home_gf": 0.43,
+   "home_ga": 0.71,
    "away_n": 8,
    "away_gf": 1.0,
    "away_ga": 2.0,
-   "home_gf_x": 0.5,
-   "home_ga_x": 0.83,
+   "home_gf_x": 0.43,
+   "home_ga_x": 0.71,
    "away_gf_x": 1.0,
    "away_ga_x": 1.33,
-   "total_n": 14,
-   "form6": "LLWLLL",
-   "form6_pts": 3,
+   "total_n": 15,
+   "form6": "LWLLLD",
+   "form6_pts": 4,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "5",
-     "side": "A",
-     "opp": "Udinese",
-     "gf": 1,
-     "ga": 0,
-     "res": "W"
-    },
     {
      "d": "2026-10-11",
      "r": "6",
@@ -856,6 +847,15 @@
      "gf": 1,
      "ga": 3,
      "res": "L"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "15",
+     "side": "H",
+     "opp": "Venezia",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
     }
    ]
   },
@@ -970,26 +970,17 @@
    "home_n": 7,
    "home_gf": 1.43,
    "home_ga": 2.29,
-   "away_n": 7,
+   "away_n": 8,
    "away_gf": 1.0,
-   "away_ga": 2.43,
+   "away_ga": 2.12,
    "home_gf_x": 1.2,
    "home_ga_x": 1.2,
-   "away_gf_x": 0.83,
-   "away_ga_x": 2.17,
-   "total_n": 14,
-   "form6": "LLLLDL",
-   "form6_pts": 1,
+   "away_gf_x": 0.86,
+   "away_ga_x": 1.86,
+   "total_n": 15,
+   "form6": "LLLDLW",
+   "form6_pts": 4,
    "recent": [
-    {
-     "d": "2026-09-18",
-     "r": "5",
-     "side": "A",
-     "opp": "Monza",
-     "gf": 1,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-11",
      "r": "6",
@@ -1070,6 +1061,15 @@
      "gf": 1,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "15",
+     "side": "A",
+     "opp": "Lecce",
+     "gf": 1,
+     "ga": 0,
+     "res": "W"
     }
    ]
   },
@@ -1505,26 +1505,17 @@
    "home_n": 8,
    "home_gf": 0.88,
    "home_ga": 1.5,
-   "away_n": 6,
-   "away_gf": 0.5,
-   "away_ga": 2.33,
+   "away_n": 7,
+   "away_gf": 0.43,
+   "away_ga": 2.0,
    "home_gf_x": 0.71,
    "home_ga_x": 1.14,
-   "away_gf_x": 0.6,
-   "away_ga_x": 2.0,
-   "total_n": 14,
-   "form6": "LLWLDW",
-   "form6_pts": 7,
+   "away_gf_x": 0.5,
+   "away_ga_x": 1.67,
+   "total_n": 15,
+   "form6": "LWLDWD",
+   "form6_pts": 8,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "5",
-     "side": "H",
-     "opp": "Lazio",
-     "gf": 0,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-12",
      "r": "6",
@@ -1605,33 +1596,33 @@
      "gf": 2,
      "ga": 1,
      "res": "W"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "15",
+     "side": "A",
+     "opp": "Cagliari",
+     "gf": 0,
+     "ga": 0,
+     "res": "D"
     }
    ]
   },
   "Lecce": {
-   "home_n": 6,
-   "home_gf": 1.0,
-   "home_ga": 2.33,
+   "home_n": 7,
+   "home_gf": 0.86,
+   "home_ga": 2.14,
    "away_n": 8,
    "away_gf": 1.0,
    "away_ga": 1.62,
-   "home_gf_x": 1.2,
-   "home_ga_x": 2.0,
+   "home_gf_x": 1.0,
+   "home_ga_x": 1.83,
    "away_gf_x": 1.0,
    "away_ga_x": 1.14,
-   "total_n": 14,
-   "form6": "LLDLLW",
+   "total_n": 15,
+   "form6": "LDLLWL",
    "form6_pts": 4,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "5",
-     "side": "A",
-     "opp": "AC Milan",
-     "gf": 0,
-     "ga": 3,
-     "res": "L"
-    },
     {
      "d": "2026-10-11",
      "r": "6",
@@ -1712,6 +1703,15 @@
      "gf": 1,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "15",
+     "side": "H",
+     "opp": "Sassuolo",
+     "gf": 0,
+     "ga": 1,
+     "res": "L"
     }
    ]
   },
@@ -1933,26 +1933,17 @@
    "home_n": 7,
    "home_gf": 1.14,
    "home_ga": 1.29,
-   "away_n": 7,
-   "away_gf": 1.43,
-   "away_ga": 0.86,
+   "away_n": 8,
+   "away_gf": 1.38,
+   "away_ga": 1.0,
    "home_gf_x": 1.14,
    "home_ga_x": 1.29,
    "away_gf_x": 1.0,
-   "away_ga_x": 0.67,
-   "total_n": 14,
-   "form6": "WWWDDW",
-   "form6_pts": 14,
+   "away_ga_x": 0.86,
+   "total_n": 15,
+   "form6": "WWDDWL",
+   "form6_pts": 11,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "5",
-     "side": "H",
-     "opp": "Torino",
-     "gf": 1,
-     "ga": 1,
-     "res": "D"
-    },
     {
      "d": "2026-10-11",
      "r": "6",
@@ -2033,6 +2024,15 @@
      "gf": 1,
      "ga": 0,
      "res": "W"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "15",
+     "side": "A",
+     "opp": "Como",
+     "gf": 1,
+     "ga": 2,
+     "res": "L"
     }
    ]
   },

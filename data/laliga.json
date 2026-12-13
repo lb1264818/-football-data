@@ -1,7 +1,7 @@
 {
  "league": "西甲",
  "season": "2026-2027",
- "ft": 153,
+ "ft": 157,
  "teams": {
   "Sevilla": {
    "home_n": 8,
@@ -114,26 +114,17 @@
    "home_n": 8,
    "home_gf": 1.38,
    "home_ga": 1.75,
-   "away_n": 7,
-   "away_gf": 1.0,
+   "away_n": 8,
+   "away_gf": 0.88,
    "away_ga": 2.0,
    "home_gf_x": 1.57,
    "home_ga_x": 1.29,
-   "away_gf_x": 0.8,
-   "away_ga_x": 1.0,
-   "total_n": 15,
-   "form6": "WLLWWL",
-   "form6_pts": 9,
+   "away_gf_x": 0.67,
+   "away_ga_x": 1.17,
+   "total_n": 16,
+   "form6": "LLWWLL",
+   "form6_pts": 6,
    "recent": [
-    {
-     "d": "2026-09-15",
-     "r": "6",
-     "side": "H",
-     "opp": "Espanyol",
-     "gf": 2,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-09-19",
      "r": "7",
@@ -214,6 +205,15 @@
      "gf": 0,
      "ga": 5,
      "res": "L"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "16",
+     "side": "A",
+     "opp": "Villarreal",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
     }
    ]
   },
@@ -221,26 +221,17 @@
    "home_n": 8,
    "home_gf": 2.0,
    "home_ga": 1.12,
-   "away_n": 7,
-   "away_gf": 0.86,
-   "away_ga": 1.71,
+   "away_n": 8,
+   "away_gf": 1.12,
+   "away_ga": 1.88,
    "home_gf_x": 1.57,
    "home_ga_x": 1.0,
-   "away_gf_x": 0.83,
-   "away_ga_x": 1.0,
-   "total_n": 15,
-   "form6": "DLDWWD",
+   "away_gf_x": 1.14,
+   "away_ga_x": 1.29,
+   "total_n": 16,
+   "form6": "LDWWDD",
    "form6_pts": 9,
    "recent": [
-    {
-     "d": "2026-09-15",
-     "r": "6",
-     "side": "H",
-     "opp": "Valencia",
-     "gf": 0,
-     "ga": 1,
-     "res": "L"
-    },
     {
      "d": "2026-09-19",
      "r": "7",
@@ -320,6 +311,15 @@
      "opp": "Espanyol",
      "gf": 2,
      "ga": 2,
+     "res": "D"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "16",
+     "side": "A",
+     "opp": "Levante",
+     "gf": 3,
+     "ga": 3,
      "res": "D"
     }
    ]
@@ -539,29 +539,20 @@
    ]
   },
   "Levante": {
-   "home_n": 7,
-   "home_gf": 2.14,
-   "home_ga": 2.29,
+   "home_n": 8,
+   "home_gf": 2.25,
+   "home_ga": 2.38,
    "away_n": 8,
    "away_gf": 0.5,
    "away_ga": 1.38,
-   "home_gf_x": 1.6,
-   "home_ga_x": 2.0,
+   "home_gf_x": 1.83,
+   "home_ga_x": 2.17,
    "away_gf_x": 0.5,
    "away_ga_x": 1.38,
-   "total_n": 15,
-   "form6": "LLDDLL",
-   "form6_pts": 2,
+   "total_n": 16,
+   "form6": "LDDLLD",
+   "form6_pts": 3,
    "recent": [
-    {
-     "d": "2026-09-20",
-     "r": "7",
-     "side": "A",
-     "opp": "Villarreal",
-     "gf": 1,
-     "ga": 3,
-     "res": "L"
-    },
     {
      "d": "2026-10-12",
      "r": "8",
@@ -642,6 +633,15 @@
      "gf": 1,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "16",
+     "side": "H",
+     "opp": "Deportivo Alavés",
+     "gf": 3,
+     "ga": 3,
+     "res": "D"
     }
    ]
   },
@@ -649,26 +649,17 @@
    "home_n": 8,
    "home_gf": 1.88,
    "home_ga": 1.88,
-   "away_n": 7,
-   "away_gf": 1.29,
-   "away_ga": 2.86,
+   "away_n": 8,
+   "away_gf": 1.25,
+   "away_ga": 2.62,
    "home_gf_x": 1.88,
    "home_ga_x": 1.88,
-   "away_gf_x": 1.4,
-   "away_ga_x": 1.6,
-   "total_n": 15,
-   "form6": "WLWWWL",
-   "form6_pts": 12,
+   "away_gf_x": 1.33,
+   "away_ga_x": 1.5,
+   "total_n": 16,
+   "form6": "LWWWLD",
+   "form6_pts": 10,
    "recent": [
-    {
-     "d": "2026-09-16",
-     "r": "6",
-     "side": "A",
-     "opp": "Barcelona",
-     "gf": 2,
-     "ga": 7,
-     "res": "L"
-    },
     {
      "d": "2026-09-19",
      "r": "7",
@@ -749,33 +740,33 @@
      "gf": 1,
      "ga": 2,
      "res": "L"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "16",
+     "side": "A",
+     "opp": "Real Betis",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
   "Villarreal": {
-   "home_n": 7,
-   "home_gf": 1.57,
-   "home_ga": 1.14,
+   "home_n": 8,
+   "home_gf": 1.62,
+   "home_ga": 1.0,
    "away_n": 8,
    "away_gf": 1.62,
    "away_ga": 1.5,
-   "home_gf_x": 1.57,
-   "home_ga_x": 1.14,
+   "home_gf_x": 1.62,
+   "home_ga_x": 1.0,
    "away_gf_x": 1.62,
    "away_ga_x": 1.5,
-   "total_n": 15,
-   "form6": "WLWLWW",
+   "total_n": 16,
+   "form6": "LWLWWW",
    "form6_pts": 12,
    "recent": [
-    {
-     "d": "2026-09-17",
-     "r": "6",
-     "side": "A",
-     "opp": "Málaga",
-     "gf": 3,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-09-20",
      "r": "7",
@@ -855,6 +846,15 @@
      "opp": "Real Sociedad",
      "gf": 3,
      "ga": 1,
+     "res": "W"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "16",
+     "side": "H",
+     "opp": "Rayo Vallecano",
+     "gf": 2,
+     "ga": 0,
      "res": "W"
     }
    ]
@@ -1181,9 +1181,9 @@
    ]
   },
   "Málaga": {
-   "home_n": 7,
-   "home_gf": 1.29,
-   "home_ga": 2.29,
+   "home_n": 8,
+   "home_gf": 1.12,
+   "home_ga": 2.75,
    "away_n": 8,
    "away_gf": 0.5,
    "away_ga": 2.25,
@@ -1191,19 +1191,10 @@
    "home_ga_x": 1.4,
    "away_gf_x": 0.5,
    "away_ga_x": 1.33,
-   "total_n": 15,
-   "form6": "DLLLLL",
-   "form6_pts": 1,
+   "total_n": 16,
+   "form6": "LLLLLL",
+   "form6_pts": 0,
    "recent": [
-    {
-     "d": "2026-09-17",
-     "r": "6",
-     "side": "H",
-     "opp": "Villarreal",
-     "gf": 1,
-     "ga": 3,
-     "res": "L"
-    },
     {
      "d": "2026-09-20",
      "r": "7",
@@ -1284,33 +1275,33 @@
      "gf": 1,
      "ga": 6,
      "res": "L"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "16",
+     "side": "H",
+     "opp": "Barcelona",
+     "gf": 0,
+     "ga": 6,
+     "res": "L"
     }
    ]
   },
   "Real Betis": {
-   "home_n": 7,
-   "home_gf": 1.71,
-   "home_ga": 1.29,
+   "home_n": 8,
+   "home_gf": 1.62,
+   "home_ga": 1.25,
    "away_n": 8,
    "away_gf": 1.88,
    "away_ga": 1.62,
    "home_gf_x": 1.0,
-   "home_ga_x": 0.4,
+   "home_ga_x": 0.5,
    "away_gf_x": 1.17,
    "away_ga_x": 0.5,
-   "total_n": 15,
-   "form6": "DWWDLW",
+   "total_n": 16,
+   "form6": "WWDLWD",
    "form6_pts": 11,
    "recent": [
-    {
-     "d": "2026-09-17",
-     "r": "6",
-     "side": "H",
-     "opp": "Getafe",
-     "gf": 1,
-     "ga": 0,
-     "res": "W"
-    },
     {
      "d": "2026-09-20",
      "r": "7",
@@ -1391,6 +1382,15 @@
      "gf": 6,
      "ga": 5,
      "res": "W"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "16",
+     "side": "H",
+     "opp": "Racing de Santander",
+     "gf": 1,
+     "ga": 1,
+     "res": "D"
     }
    ]
   },
@@ -1933,26 +1933,17 @@
    "home_n": 9,
    "home_gf": 3.67,
    "home_ga": 1.22,
-   "away_n": 7,
-   "away_gf": 4.14,
-   "away_ga": 1.0,
+   "away_n": 8,
+   "away_gf": 4.38,
+   "away_ga": 0.88,
    "home_gf_x": 2.2,
    "home_ga_x": 1.0,
    "away_gf_x": 2.5,
    "away_ga_x": 1.0,
-   "total_n": 16,
+   "total_n": 17,
    "form6": "WWWWWW",
    "form6_pts": 18,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "7",
-     "side": "A",
-     "opp": "Sevilla",
-     "gf": 3,
-     "ga": 1,
-     "res": "W"
-    },
     {
      "d": "2026-10-10",
      "r": "8",
@@ -2032,6 +2023,15 @@
      "opp": "Celta Vigo",
      "gf": 4,
      "ga": 1,
+     "res": "W"
+    },
+    {
+     "d": "2026-12-12",
+     "r": "16",
+     "side": "A",
+     "opp": "Málaga",
+     "gf": 6,
+     "ga": 0,
      "res": "W"
     }
    ]
