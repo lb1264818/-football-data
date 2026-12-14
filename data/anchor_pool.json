@@ -1,76 +1,21 @@
 {
  "summary": {
-  "date": "2026-12-13",
-  "fetched": "2026-12-13 10:34 CST",
+  "date": "2026-12-14",
+  "fetched": "2026-12-14 10:47 CST",
   "provider": "oddsapi",
   "window_h": 48,
-  "n_events": 2,
-  "n_x12": 2,
+  "n_events": 0,
+  "n_x12": 0,
   "n_ah": 0,
-  "n_ou": 2,
+  "n_ou": 0,
   "credits": 15,
-  "remaining": 162
+  "remaining": 136
  },
  "comps": [],
- "events": [
-  {
-   "id": "0a0c6874861ad205b7c7b3f02799df29",
-   "name": "Vancouver Whitecaps FC - St. Louis City SC",
-   "lg": "美职",
-   "utc_cst": "2026-12-13 10:00",
-   "x12": {
-    "x12": [
-     1.23,
-     5.35,
-     10.5
-    ],
-    "fair": [
-     0.7367,
-     0.1719,
-     0.0913
-    ],
-    "n": 17
-   },
-   "ou": {
-    "3.5": [
-     1.95,
-     1.75,
-     10,
-     0.4723
-    ]
-   }
-  },
-  {
-   "id": "b16e0c6ab2e156fd65b3d09740a82282",
-   "name": "Lincoln City - Norwich City",
-   "lg": "英冠",
-   "utc_cst": "2026-12-13 22:00",
-   "x12": {
-    "x12": [
-     3.3,
-     3.5,
-     2.05
-    ],
-    "fair": [
-     0.2805,
-     0.2662,
-     0.4533
-    ],
-    "n": 21
-   },
-   "ou": {
-    "2.5": [
-     1.85,
-     1.91,
-     14,
-     0.5087
-    ]
-   }
-  }
- ],
+ "events": [],
  "diag": {
   "status": "ok",
   "credits": 15,
-  "remaining": 162
+  "remaining": 136
  }
 }
