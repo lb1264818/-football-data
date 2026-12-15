@@ -1,7 +1,7 @@
 {
  "league": "英超",
  "season": "2026-2027",
- "ft": 149,
+ "ft": 150,
  "teams": {
   "Arsenal": {
    "home_n": 7,
@@ -218,29 +218,20 @@
    ]
   },
   "Hull City": {
-   "home_n": 7,
-   "home_gf": 1.43,
-   "home_ga": 0.86,
+   "home_n": 8,
+   "home_gf": 1.5,
+   "home_ga": 0.75,
    "away_n": 7,
    "away_gf": 1.29,
    "away_ga": 1.14,
-   "home_gf_x": 1.43,
-   "home_ga_x": 0.86,
+   "home_gf_x": 1.5,
+   "home_ga_x": 0.75,
    "away_gf_x": 1.29,
    "away_ga_x": 1.14,
-   "total_n": 14,
-   "form6": "DLWWDW",
-   "form6_pts": 11,
+   "total_n": 15,
+   "form6": "LWWDWW",
+   "form6_pts": 13,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "5",
-     "side": "A",
-     "opp": "Newcastle United",
-     "gf": 1,
-     "ga": 2,
-     "res": "L"
-    },
     {
      "d": "2026-10-11",
      "r": "6",
@@ -318,6 +309,15 @@
      "r": "14",
      "side": "A",
      "opp": "Bournemouth",
+     "gf": 2,
+     "ga": 0,
+     "res": "W"
+    },
+    {
+     "d": "2026-12-14",
+     "r": "15",
+     "side": "H",
+     "opp": "Tottenham Hotspur",
      "gf": 2,
      "ga": 0,
      "res": "W"
@@ -1184,26 +1184,17 @@
    "home_n": 8,
    "home_gf": 1.38,
    "home_ga": 1.0,
-   "away_n": 6,
-   "away_gf": 0.83,
-   "away_ga": 0.83,
+   "away_n": 7,
+   "away_gf": 0.71,
+   "away_ga": 1.0,
    "home_gf_x": 1.38,
    "home_ga_x": 1.0,
-   "away_gf_x": 0.83,
-   "away_ga_x": 0.83,
-   "total_n": 14,
-   "form6": "WLWWDD",
-   "form6_pts": 11,
+   "away_gf_x": 0.71,
+   "away_ga_x": 1.0,
+   "total_n": 15,
+   "form6": "LWWDDL",
+   "form6_pts": 8,
    "recent": [
-    {
-     "d": "2026-09-19",
-     "r": "5",
-     "side": "H",
-     "opp": "Aston Villa",
-     "gf": 2,
-     "ga": 3,
-     "res": "L"
-    },
     {
      "d": "2026-10-10",
      "r": "6",
@@ -1284,6 +1275,15 @@
      "gf": 1,
      "ga": 1,
      "res": "D"
+    },
+    {
+     "d": "2026-12-14",
+     "r": "15",
+     "side": "A",
+     "opp": "Hull City",
+     "gf": 0,
+     "ga": 2,
+     "res": "L"
     }
    ]
   },

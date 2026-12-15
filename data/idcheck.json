@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14 02:47 UTC",
+ "fetched": "2026-12-15 02:29 UTC",
  "ts": {
   "日职": {
    "found": true,
@@ -196,50 +196,50 @@
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 126,
-   "last": "Wolfsburg"
+   "rows": 135,
+   "last": "Osnabruck"
   },
   "N1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 134,
-   "last": "Go Ahead Eagles"
+   "rows": 142,
+   "last": "Ajax"
   },
   "D1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 108,
-   "last": "Elversberg"
+   "rows": 117,
+   "last": "Werder Bremen"
   },
   "E1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 240,
-   "last": "Southampton"
+   "rows": 252,
+   "last": "Lincoln"
   },
   "P1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 116,
-   "last": "Alverca"
+   "rows": 125,
+   "last": "Benfica"
   },
   "SC0": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 101,
-   "last": "Hibernian"
+   "rows": 105,
+   "last": "Hearts"
   },
   "F1": {
    "kind": "main",
    "ou": true,
    "x12": true,
-   "rows": 117,
-   "last": "Marseille"
+   "rows": 126,
+   "last": "Lyon"
   }
  },
  "errors": []
