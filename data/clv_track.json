@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-15 02:28 UTC",
+ "fetched": "2026-12-16 01:53 UTC",
  "since": "2026-11-23",
- "today": "2026-12-15",
+ "today": "2026-12-16",
  "data_last_date": "2026-12-14",
  "rule": {
   "market": "ou2.5",
@@ -214,7 +214,7 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "126",
+  "remaining": "101",
   "n_sig": 0,
   "signals": [],
   "snap_n": 132,
