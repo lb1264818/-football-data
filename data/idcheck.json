@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18 01:44 UTC",
+ "fetched": "2026-12-19 01:43 UTC",
  "ts": {
   "日职": {
    "found": true,
@@ -175,8 +175,8 @@
    "kind": "new",
    "ou": false,
    "x12": true,
-   "rows": 4710,
-   "last": "13/12/2026"
+   "rows": 4712,
+   "last": "16/12/2026"
   },
   "NOR": {
    "kind": "new",
