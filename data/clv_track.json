@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-20 01:37 UTC",
+ "fetched": "2026-12-21 02:07 UTC",
  "since": "2026-11-23",
- "today": "2026-12-20",
+ "today": "2026-12-21",
  "data_last_date": "2026-12-14",
  "rule": {
   "market": "ou2.5",
@@ -214,35 +214,10 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "28",
-  "n_sig": 2,
-  "signals": [
-   {
-    "lg": "GER1",
-    "h": "SC Freiburg",
-    "a": "VfB Stuttgart",
-    "start": "2026-12-20T14:30:00Z",
-    "dT": -0.1676,
-    "pick": "UNDER",
-    "line": 2.5,
-    "odds": 2.46,
-    "book": "onexbet",
-    "hours_to_ko": 12.9
-   },
-   {
-    "lg": "POR",
-    "h": "Nacional",
-    "a": "Moreirense FC",
-    "start": "2026-12-20T15:30:00Z",
-    "dT": -0.1523,
-    "pick": "UNDER",
-    "line": 2.5,
-    "odds": 1.53,
-    "book": "marathonbet",
-    "hours_to_ko": 13.9
-   }
-  ],
-  "snap_n": 101,
+  "remaining": "19",
+  "n_sig": 0,
+  "signals": [],
+  "snap_n": 93,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"
