@@ -1,32 +1,32 @@
 {
- "fetched": "2026-12-21 02:07 UTC",
+ "fetched": "2026-12-22 01:52 UTC",
  "since": "2026-11-23",
- "today": "2026-12-21",
- "data_last_date": "2026-12-14",
+ "today": "2026-12-22",
+ "data_last_date": "2026-12-21",
  "rule": {
   "market": "ou2.5",
   "sig": 0.06,
   "desc": "bet only when total-goals T moves >=0.06 toward one side, follow the move"
  },
  "all": {
-  "n": 1068,
-  "hit": 0.5534,
-  "units": 43.8,
-  "roi": 0.041,
-  "z_roi": 1.35,
-  "clv_mean": 1.95,
-  "clv_pos": 0.5552,
-  "z_clv": 13.35
+  "n": 1129,
+  "hit": 0.5554,
+  "units": 45.51,
+  "roi": 0.0403,
+  "z_roi": 1.37,
+  "clv_mean": 1.91,
+  "clv_pos": 0.5527,
+  "z_clv": 13.58
  },
  "live": {
-  "n": 228,
-  "hit": 0.5088,
-  "units": 0.23,
-  "roi": 0.001,
-  "z_roi": 0.01,
-  "clv_mean": 1.84,
-  "clv_pos": 0.5175,
-  "z_clv": 5.81
+  "n": 289,
+  "hit": 0.526,
+  "units": 1.94,
+  "roi": 0.0067,
+  "z_roi": 0.11,
+  "clv_mean": 1.71,
+  "clv_pos": 0.5156,
+  "z_clv": 6.34
  },
  "hist": {
   "n": 840,
@@ -39,24 +39,24 @@
   "z_clv": 12.02
  },
  "trade": {
-  "n": 487,
-  "hit": 0.6016,
-  "units": 53.45,
-  "roi": 0.1098,
-  "z_roi": 2.52,
-  "clv_mean": 5.16,
-  "clv_pos": 0.9076,
-  "z_clv": 21.3
+  "n": 515,
+  "hit": 0.6,
+  "units": 51.93,
+  "roi": 0.1008,
+  "z_roi": 2.39,
+  "clv_mean": 5.08,
+  "clv_pos": 0.9068,
+  "z_clv": 21.79
  },
  "watch": {
-  "n": 581,
-  "hit": 0.5129,
-  "units": -9.65,
-  "roi": -0.0166,
-  "z_roi": -0.39,
-  "clv_mean": -0.73,
-  "clv_pos": 0.2599,
-  "z_clv": -11.54
+  "n": 614,
+  "hit": 0.5179,
+  "units": -6.42,
+  "roi": -0.0105,
+  "z_roi": -0.25,
+  "clv_mean": -0.74,
+  "clv_pos": 0.2557,
+  "z_clv": -12.14
  },
  "thresholds": {
   "watch_min": 0.06,
@@ -65,68 +65,68 @@
  "by_band": [
   {
    "band": "0.06~0.10",
-   "n": 359,
-   "hit": 0.4875,
-   "units": -22.92,
-   "roi": -0.0638,
-   "z_roi": -1.19,
+   "n": 377,
+   "hit": 0.4907,
+   "units": -23.6,
+   "roi": -0.0626,
+   "z_roi": -1.2,
    "clv_mean": -1.4,
-   "clv_pos": 0.0446,
-   "z_clv": -26.48
+   "clv_pos": 0.0424,
+   "z_clv": -27.25
   },
   {
    "band": "0.10~0.15",
-   "n": 222,
-   "hit": 0.5541,
-   "units": 13.27,
-   "roi": 0.0598,
-   "z_roi": 0.87,
-   "clv_mean": 0.35,
-   "clv_pos": 0.6081,
-   "z_clv": 3.2
+   "n": 237,
+   "hit": 0.5612,
+   "units": 17.18,
+   "roi": 0.0725,
+   "z_roi": 1.09,
+   "clv_mean": 0.31,
+   "clv_pos": 0.5949,
+   "z_clv": 2.96
   },
   {
    "band": "0.15~9.99",
-   "n": 487,
-   "hit": 0.6016,
-   "units": 53.45,
-   "roi": 0.1098,
-   "z_roi": 2.52,
-   "clv_mean": 5.16,
-   "clv_pos": 0.9076,
-   "z_clv": 21.3
+   "n": 515,
+   "hit": 0.6,
+   "units": 51.93,
+   "roi": 0.1008,
+   "z_roi": 2.39,
+   "clv_mean": 5.08,
+   "clv_pos": 0.9068,
+   "z_clv": 21.79
   }
  ],
  "by_league": {
   "EPL": {
-   "n": 108,
-   "hit": 0.4907,
-   "units": -1.94,
-   "roi": -0.018,
-   "z_roi": -0.18,
-   "clv_mean": 2.13,
-   "clv_pos": 0.5741,
-   "z_clv": 5.09
+   "n": 113,
+   "hit": 0.4867,
+   "units": -3.88,
+   "roi": -0.0343,
+   "z_roi": -0.35,
+   "clv_mean": 2.28,
+   "clv_pos": 0.5929,
+   "z_clv": 5.54
   },
   "ITA": {
-   "n": 115,
-   "hit": 0.5652,
-   "units": 5.34,
-   "roi": 0.0464,
-   "z_roi": 0.52,
-   "clv_mean": 2.61,
-   "clv_pos": 0.6957,
-   "z_clv": 6.92
+   "n": 123,
+   "hit": 0.561,
+   "units": 3.96,
+   "roi": 0.0322,
+   "z_roi": 0.38,
+   "clv_mean": 2.45,
+   "clv_pos": 0.6667,
+   "z_clv": 6.82
   },
   "ESP": {
-   "n": 126,
-   "hit": 0.4762,
-   "units": -19.77,
-   "roi": -0.1569,
-   "z_roi": -1.87,
-   "clv_mean": 2.23,
-   "clv_pos": 0.5476,
-   "z_clv": 4.87
+   "n": 135,
+   "hit": 0.4889,
+   "units": -19.02,
+   "roi": -0.1409,
+   "z_roi": -1.75,
+   "clv_mean": 2.22,
+   "clv_pos": 0.5481,
+   "z_clv": 4.98
   },
   "FRA1": {
    "n": 96,
@@ -149,64 +149,64 @@
    "z_clv": 0.88
   },
   "GER1": {
-   "n": 86,
-   "hit": 0.6279,
-   "units": 12.26,
-   "roi": 0.1426,
-   "z_roi": 1.27,
-   "clv_mean": 1.87,
-   "clv_pos": 0.4884,
-   "z_clv": 3.19
+   "n": 93,
+   "hit": 0.6022,
+   "units": 7.92,
+   "roi": 0.0852,
+   "z_roi": 0.79,
+   "clv_mean": 1.75,
+   "clv_pos": 0.4946,
+   "z_clv": 3.2
   },
   "GER2": {
-   "n": 78,
-   "hit": 0.5897,
-   "units": 8.74,
-   "roi": 0.1121,
-   "z_roi": 0.98,
-   "clv_mean": 0.68,
-   "clv_pos": 0.4744,
-   "z_clv": 1.63
+   "n": 83,
+   "hit": 0.5783,
+   "units": 6.79,
+   "roi": 0.0818,
+   "z_roi": 0.74,
+   "clv_mean": 0.78,
+   "clv_pos": 0.4819,
+   "z_clv": 1.94
   },
   "NED": {
-   "n": 90,
-   "hit": 0.5444,
-   "units": -0.2,
-   "roi": -0.0022,
-   "z_roi": -0.02,
-   "clv_mean": 3.07,
-   "clv_pos": 0.6444,
-   "z_clv": 3.48
+   "n": 97,
+   "hit": 0.5567,
+   "units": 3.45,
+   "roi": 0.0356,
+   "z_roi": 0.32,
+   "clv_mean": 2.98,
+   "clv_pos": 0.6495,
+   "z_clv": 3.62
   },
   "ENG2": {
-   "n": 166,
-   "hit": 0.5602,
-   "units": 12.73,
-   "roi": 0.0767,
-   "z_roi": 1.0,
-   "clv_mean": 1.32,
-   "clv_pos": 0.4819,
-   "z_clv": 5.21
+   "n": 175,
+   "hit": 0.5714,
+   "units": 16.43,
+   "roi": 0.0939,
+   "z_roi": 1.27,
+   "clv_mean": 1.24,
+   "clv_pos": 0.4743,
+   "z_clv": 5.11
   },
   "POR": {
-   "n": 80,
-   "hit": 0.525,
-   "units": -5.02,
-   "roi": -0.0628,
-   "z_roi": -0.61,
-   "clv_mean": 1.59,
-   "clv_pos": 0.6,
-   "z_clv": 3.83
+   "n": 87,
+   "hit": 0.5517,
+   "units": -2.08,
+   "roi": -0.0239,
+   "z_roi": -0.25,
+   "clv_mean": 1.47,
+   "clv_pos": 0.5862,
+   "z_clv": 3.78
   },
   "SCO": {
-   "n": 68,
-   "hit": 0.5441,
-   "units": 2.89,
-   "roi": 0.0425,
-   "z_roi": 0.35,
-   "clv_mean": 1.48,
-   "clv_pos": 0.4706,
-   "z_clv": 3.3
+   "n": 72,
+   "hit": 0.5417,
+   "units": 3.17,
+   "roi": 0.044,
+   "z_roi": 0.37,
+   "clv_mean": 1.37,
+   "clv_pos": 0.4583,
+   "z_clv": 3.21
   }
  },
  "today_signals": [],
@@ -214,10 +214,10 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "19",
+  "remaining": "9",
   "n_sig": 0,
   "signals": [],
-  "snap_n": 93,
+  "snap_n": 140,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"

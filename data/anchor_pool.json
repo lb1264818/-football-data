@@ -1,7 +1,7 @@
 {
  "summary": {
-  "date": "2026-12-21",
-  "fetched": "2026-12-21 10:07 CST",
+  "date": "2026-12-22",
+  "fetched": "2026-12-22 09:52 CST",
   "provider": "oddsapi",
   "window_h": 48,
   "n_events": 0,
@@ -9,13 +9,13 @@
   "n_ah": 0,
   "n_ou": 0,
   "credits": 0,
-  "remaining": 19
+  "remaining": 9
  },
  "comps": [],
  "events": [],
  "diag": {
   "status": "ok",
   "credits": 0,
-  "remaining": 19
+  "remaining": 9
  }
 }
