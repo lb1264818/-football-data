@@ -1,9 +1,9 @@
 {
  "EPL|2026-12-26T12:30:00Z|Aston Villa": {
   "pt": 2.5,
-  "T": 2.7,
-  "over": 1.92,
-  "under": 1.97,
+  "T": 2.711,
+  "over": 1.91,
+  "under": 1.98,
   "book": "pinnacle",
   "home": "Aston Villa",
   "away": "Leeds United",
@@ -161,10 +161,10 @@
  },
  "EPL|2026-12-30T19:30:00Z|Manchester United": {
   "pt": 2.5,
-  "T": 2.84,
-  "over": 1.78,
-  "under": 2.09,
-  "book": "pinnacle",
+  "T": 2.862,
+  "over": 1.81,
+  "under": 2.17,
+  "book": "onexbet",
   "home": "Manchester United",
   "away": "Sunderland",
   "start": "2026-12-30T19:30:00Z"
@@ -221,9 +221,9 @@
  },
  "ITA|2027-01-02T14:00:00Z|Fiorentina": {
   "pt": 2.5,
-  "T": 2.984,
-  "over": 1.72,
-  "under": 2.31,
+  "T": 3.031,
+  "over": 1.69,
+  "under": 2.37,
   "book": "onexbet",
   "home": "Fiorentina",
   "away": "Lazio",
@@ -231,9 +231,9 @@
  },
  "ITA|2027-01-02T14:00:00Z|Torino": {
   "pt": 2.5,
-  "T": 2.637,
-  "over": 1.95,
-  "under": 1.88,
+  "T": 2.565,
+  "over": 2.03,
+  "under": 1.82,
   "book": "pinnacle",
   "home": "Torino",
   "away": "Venezia",
@@ -421,9 +421,9 @@
  },
  "ESP|2027-01-02T15:15:00Z|Levante": {
   "pt": 2.5,
-  "T": 2.637,
-  "over": 1.95,
-  "under": 1.88,
+  "T": 2.627,
+  "over": 1.96,
+  "under": 1.87,
   "book": "pinnacle",
   "home": "Levante",
   "away": "Valencia",
@@ -441,9 +441,9 @@
  },
  "ESP|2027-01-02T20:00:00Z|Espanyol": {
   "pt": 3.5,
-  "T": 3.722,
-  "over": 1.87,
-  "under": 1.95,
+  "T": 3.773,
+  "over": 1.83,
+  "under": 1.99,
   "book": "pinnacle",
   "home": "Espanyol",
   "away": "Barcelona",
@@ -471,9 +471,9 @@
  },
  "ESP|2027-01-03T17:30:00Z|Real Racing Club de Santander": {
   "pt": 3.5,
-  "T": 3.258,
-  "over": 2.4,
-  "under": 1.67,
+  "T": 3.353,
+  "over": 2.28,
+  "under": 1.73,
   "book": "onexbet",
   "home": "Real Racing Club de Santander",
   "away": "Athletic Bilbao",
@@ -481,10 +481,10 @@
  },
  "ESP|2027-01-03T17:30:00Z|M\u00e1laga": {
   "pt": 2.5,
-  "T": 2.851,
-  "over": 1.77,
-  "under": 2.1,
-  "book": "pinnacle",
+  "T": 2.852,
+  "over": 1.81,
+  "under": 2.15,
+  "book": "onexbet",
   "home": "M\u00e1laga",
   "away": "Elche CF",
   "start": "2027-01-03T17:30:00Z"
@@ -539,16 +539,6 @@
   "away": "Rayo Vallecano",
   "start": "2027-01-09T15:15:00Z"
  },
- "ESP|2027-01-09T17:30:00Z|Valencia": {
-  "pt": 2.5,
-  "T": 2.648,
-  "over": 1.94,
-  "under": 1.89,
-  "book": "pinnacle",
-  "home": "Valencia",
-  "away": "M\u00e1laga",
-  "start": "2027-01-09T17:30:00Z"
- },
  "ESP|2027-01-09T20:00:00Z|Real Madrid": {
   "pt": 4.5,
   "T": 4.589,
@@ -561,9 +551,9 @@
  },
  "ESP|2027-01-10T13:00:00Z|Alav\u00e9s": {
   "pt": 2.5,
-  "T": 2.835,
+  "T": 2.84,
   "over": 1.78,
-  "under": 2.08,
+  "under": 2.09,
   "book": "pinnacle",
   "home": "Alav\u00e9s",
   "away": "Real Sociedad",
@@ -571,12 +561,22 @@
  },
  "ESP|2027-01-10T15:15:00Z|Espanyol": {
   "pt": 2.5,
-  "T": 2.921,
-  "over": 1.76,
-  "under": 2.23,
+  "T": 2.862,
+  "over": 1.81,
+  "under": 2.17,
   "book": "onexbet",
   "home": "Espanyol",
   "away": "Real Betis",
+  "start": "2027-01-10T15:15:00Z"
+ },
+ "ESP|2027-01-10T15:15:00Z|Valencia": {
+  "pt": 2.5,
+  "T": 2.632,
+  "over": 1.96,
+  "under": 1.88,
+  "book": "pinnacle",
+  "home": "Valencia",
+  "away": "M\u00e1laga",
   "start": "2027-01-10T15:15:00Z"
  },
  "ESP|2027-01-10T17:30:00Z|Athletic Bilbao": {
@@ -671,9 +671,9 @@
  },
  "FRA1|2027-01-03T16:15:00Z|Paris FC": {
   "pt": 3.5,
-  "T": 3.211,
-  "over": 2.46,
-  "under": 1.64,
+  "T": 3.222,
+  "over": 2.45,
+  "under": 1.65,
   "book": "onexbet",
   "home": "Paris FC",
   "away": "Le Havre",
@@ -711,9 +711,9 @@
  },
  "FRA1|2027-01-16T16:15:00Z|Angers": {
   "pt": 3.5,
-  "T": 3.647,
-  "over": 1.93,
-  "under": 1.89,
+  "T": 3.66,
+  "over": 1.92,
+  "under": 1.9,
   "book": "pinnacle",
   "home": "Angers",
   "away": "Paris Saint Germain",
@@ -971,9 +971,9 @@
  },
  "NED|2027-01-08T19:00:00Z|FC Twente Enschede": {
   "pt": 3.5,
-  "T": 3.766,
-  "over": 1.85,
-  "under": 2.0,
+  "T": 3.691,
+  "over": 1.9,
+  "under": 1.93,
   "book": "pinnacle",
   "home": "FC Twente Enschede",
   "away": "Fortuna Sittard",
@@ -981,9 +981,9 @@
  },
  "NED|2027-01-09T15:30:00Z|Sparta Rotterdam": {
   "pt": 2.5,
-  "T": 3.068,
-  "over": 1.62,
-  "under": 2.35,
+  "T": 3.045,
+  "over": 1.64,
+  "under": 2.33,
   "book": "onexbet",
   "home": "Sparta Rotterdam",
   "away": "Excelsior",
@@ -991,9 +991,9 @@
  },
  "NED|2027-01-09T17:45:00Z|FC Zwolle": {
   "pt": 2.5,
-  "T": 3.089,
-  "over": 1.61,
-  "under": 2.38,
+  "T": 2.981,
+  "over": 1.68,
+  "under": 2.25,
   "book": "onexbet",
   "home": "FC Zwolle",
   "away": "FC Utrecht",
@@ -1001,9 +1001,9 @@
  },
  "NED|2027-01-09T19:00:00Z|Willem II": {
   "pt": 3.5,
-  "T": 3.848,
-  "over": 1.79,
-  "under": 2.07,
+  "T": 3.778,
+  "over": 1.84,
+  "under": 2.01,
   "book": "onexbet",
   "home": "Willem II",
   "away": "Ajax",
@@ -1071,9 +1071,9 @@
  },
  "ENG2|2026-12-26T12:30:00Z|Sheffield United": {
   "pt": 2.5,
-  "T": 2.744,
-  "over": 1.85,
-  "under": 1.98,
+  "T": 2.711,
+  "over": 1.88,
+  "under": 1.95,
   "book": "pinnacle",
   "home": "Sheffield United",
   "away": "Middlesbrough",
@@ -1121,9 +1121,9 @@
  },
  "ENG2|2026-12-26T15:00:00Z|Preston North End": {
   "pt": 2.5,
-  "T": 2.674,
-  "over": 1.92,
-  "under": 1.92,
+  "T": 2.58,
+  "over": 2.01,
+  "under": 1.83,
   "book": "pinnacle",
   "home": "Preston North End",
   "away": "Derby County",
@@ -1131,9 +1131,9 @@
  },
  "ENG2|2026-12-26T15:00:00Z|Lincoln City": {
   "pt": 2.5,
-  "T": 2.552,
-  "over": 1.99,
-  "under": 1.76,
+  "T": 2.465,
+  "over": 2.09,
+  "under": 1.69,
   "book": "onexbet",
   "home": "Lincoln City",
   "away": "West Bromwich Albion",
@@ -1151,9 +1151,9 @@
  },
  "ENG2|2026-12-26T15:00:00Z|Portsmouth": {
   "pt": 2.5,
-  "T": 2.526,
-  "over": 2.02,
-  "under": 1.74,
+  "T": 2.536,
+  "over": 2.01,
+  "under": 1.75,
   "book": "onexbet",
   "home": "Portsmouth",
   "away": "Watford",
@@ -1179,31 +1179,131 @@
   "away": "Swansea City",
   "start": "2026-12-26T15:00:00Z"
  },
- "POR|2026-12-22T18:45:00Z|Braga": {
+ "ENG2|2026-12-29T18:00:00Z|Wrexham AFC": {
   "pt": 2.5,
-  "T": 2.884,
-  "over": 1.7,
-  "under": 2.08,
-  "book": "marathonbet",
-  "home": "Braga",
-  "away": "Acad\u00e9mico de Viseu",
-  "start": "2026-12-22T18:45:00Z"
+  "T": 2.604,
+  "over": 1.93,
+  "under": 1.8,
+  "book": "leovegas_se",
+  "home": "Wrexham AFC",
+  "away": "Blackburn Rovers",
+  "start": "2026-12-29T18:00:00Z"
  },
- "POR|2026-12-22T20:45:00Z|Sporting Lisbon": {
+ "ENG2|2026-12-29T19:45:00Z|Middlesbrough": {
   "pt": 3.5,
-  "T": 3.617,
-  "over": 1.98,
-  "under": 1.89,
-  "book": "pinnacle",
-  "home": "Sporting Lisbon",
-  "away": "Estoril",
-  "start": "2026-12-22T20:45:00Z"
+  "T": 3.64,
+  "over": 1.88,
+  "under": 1.83,
+  "book": "unibet_se",
+  "home": "Middlesbrough",
+  "away": "Bolton Wanderers",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T19:45:00Z|Bristol City": {
+  "pt": 2.5,
+  "T": 2.556,
+  "over": 1.97,
+  "under": 1.75,
+  "book": "unibet_se",
+  "home": "Bristol City",
+  "away": "Stoke City",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T19:45:00Z|Burnley": {
+  "pt": 2.5,
+  "T": 2.818,
+  "over": 1.74,
+  "under": 2.0,
+  "book": "unibet_se",
+  "home": "Burnley",
+  "away": "Lincoln City",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T19:45:00Z|Norwich City": {
+  "pt": 2.5,
+  "T": 3.124,
+  "over": 1.54,
+  "under": 2.35,
+  "book": "unibet_se",
+  "home": "Norwich City",
+  "away": "Charlton Athletic",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T19:45:00Z|Derby County": {
+  "pt": 2.5,
+  "T": 2.62,
+  "over": 1.91,
+  "under": 1.81,
+  "book": "unibet_se",
+  "home": "Derby County",
+  "away": "Sheffield United",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T19:45:00Z|Millwall": {
+  "pt": 2.5,
+  "T": 2.647,
+  "over": 1.88,
+  "under": 1.83,
+  "book": "unibet_se",
+  "home": "Millwall",
+  "away": "Portsmouth",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T19:45:00Z|West Bromwich Albion": {
+  "pt": 2.5,
+  "T": 2.913,
+  "over": 1.67,
+  "under": 2.1,
+  "book": "unibet_se",
+  "home": "West Bromwich Albion",
+  "away": "Preston North End",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T19:45:00Z|Swansea City": {
+  "pt": 2.5,
+  "T": 2.796,
+  "over": 1.75,
+  "under": 1.97,
+  "book": "unibet_se",
+  "home": "Swansea City",
+  "away": "Queens Park Rangers",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T19:45:00Z|Watford": {
+  "pt": 2.5,
+  "T": 2.974,
+  "over": 1.63,
+  "under": 2.17,
+  "book": "unibet_se",
+  "home": "Watford",
+  "away": "Wolverhampton Wanderers",
+  "start": "2026-12-29T19:45:00Z"
+ },
+ "ENG2|2026-12-29T20:00:00Z|Birmingham City": {
+  "pt": 3.5,
+  "T": 3.359,
+  "over": 2.15,
+  "under": 1.64,
+  "book": "unibet_se",
+  "home": "Birmingham City",
+  "away": "Cardiff City",
+  "start": "2026-12-29T20:00:00Z"
+ },
+ "ENG2|2026-12-29T20:15:00Z|Southampton": {
+  "pt": 2.5,
+  "T": 3.086,
+  "over": 1.56,
+  "under": 2.3,
+  "book": "unibet_se",
+  "home": "Southampton",
+  "away": "West Ham United",
+  "start": "2026-12-29T20:15:00Z"
  },
  "POR|2026-12-27T15:30:00Z|Santa Clara": {
   "pt": 2.5,
-  "T": 2.555,
-  "over": 2.04,
-  "under": 1.81,
+  "T": 2.544,
+  "over": 2.05,
+  "under": 1.8,
   "book": "pinnacle",
   "home": "Santa Clara",
   "away": "CF Estrela",
@@ -1211,10 +1311,10 @@
  },
  "POR|2026-12-28T18:00:00Z|CS Maritimo": {
   "pt": 2.5,
-  "T": 2.718,
-  "over": 1.83,
+  "T": 2.664,
+  "over": 1.93,
   "under": 1.91,
-  "book": "marathonbet",
+  "book": "pinnacle",
   "home": "CS Maritimo",
   "away": "Braga",
   "start": "2026-12-28T18:00:00Z"
@@ -1231,10 +1331,10 @@
  },
  "POR|2026-12-28T20:45:00Z|FC Porto": {
   "pt": 3.5,
-  "T": 3.425,
-  "over": 2.09,
-  "under": 1.69,
-  "book": "marathonbet",
+  "T": 3.61,
+  "over": 1.97,
+  "under": 1.87,
+  "book": "pinnacle",
   "home": "FC Porto",
   "away": "Nacional",
   "start": "2026-12-28T20:45:00Z"
@@ -1249,6 +1349,26 @@
   "away": "Famalic\u00e3o",
   "start": "2026-12-29T18:45:00Z"
  },
+ "POR|2026-12-29T20:45:00Z|Benfica": {
+  "pt": 3.5,
+  "T": 3.407,
+  "over": 2.11,
+  "under": 1.68,
+  "book": "marathonbet",
+  "home": "Benfica",
+  "away": "Sporting Lisbon",
+  "start": "2026-12-29T20:45:00Z"
+ },
+ "POR|2026-12-30T20:15:00Z|Estoril": {
+  "pt": 2.5,
+  "T": 2.749,
+  "over": 1.85,
+  "under": 1.99,
+  "book": "pinnacle",
+  "home": "Estoril",
+  "away": "Alverca",
+  "start": "2026-12-30T20:15:00Z"
+ },
  "SCO|2026-12-26T15:00:00Z|St Johnstone": {
   "pt": 2.5,
   "T": 2.912,
@@ -1261,10 +1381,10 @@
  },
  "SCO|2026-12-26T15:00:00Z|Celtic": {
   "pt": 3.5,
-  "T": 3.773,
-  "over": 1.83,
-  "under": 1.99,
-  "book": "pinnacle",
+  "T": 3.807,
+  "over": 1.77,
+  "under": 1.98,
+  "book": "onexbet",
   "home": "Celtic",
   "away": "Motherwell",
   "start": "2026-12-26T15:00:00Z"
@@ -1291,9 +1411,9 @@
  },
  "SCO|2026-12-26T17:45:00Z|Kilmarnock": {
   "pt": 3.5,
-  "T": 3.497,
-  "over": 2.02,
-  "under": 1.74,
+  "T": 3.479,
+  "over": 2.04,
+  "under": 1.73,
   "book": "onexbet",
   "home": "Kilmarnock",
   "away": "Rangers",
@@ -1309,95 +1429,65 @@
   "away": "Hibernian",
   "start": "2026-12-27T12:00:00Z"
  },
- "FRA2|2027-01-02T18:00:00Z|USL Dunkerque": {
+ "SCO|2026-12-30T19:45:00Z|Aberdeen": {
   "pt": 2.5,
-  "T": 2.701,
-  "over": 1.88,
-  "under": 1.93,
-  "book": "pinnacle",
-  "home": "USL Dunkerque",
-  "away": "Boulogne",
-  "start": "2027-01-02T18:00:00Z"
- },
- "FRA2|2027-01-02T18:00:00Z|Clermont": {
-  "pt": 2.5,
-  "T": 2.62,
-  "over": 1.92,
-  "under": 1.82,
+  "T": 2.867,
+  "over": 1.71,
+  "under": 2.06,
   "book": "onexbet",
-  "home": "Clermont",
-  "away": "Pau FC",
-  "start": "2027-01-02T18:00:00Z"
+  "home": "Aberdeen",
+  "away": "Motherwell",
+  "start": "2026-12-30T19:45:00Z"
  },
- "FRA2|2027-01-02T18:00:00Z|Dijon": {
-  "pt": 2.5,
-  "T": 2.685,
-  "over": 1.9,
-  "under": 1.92,
-  "book": "pinnacle",
-  "home": "Dijon",
-  "away": "Nantes",
-  "start": "2027-01-02T18:00:00Z"
- },
- "FRA2|2027-01-02T18:00:00Z|Grenoble": {
-  "pt": 2.5,
-  "T": 2.344,
-  "over": 2.25,
-  "under": 1.6,
+ "SCO|2026-12-30T19:45:00Z|Dundee United": {
+  "pt": 3.5,
+  "T": 3.584,
+  "over": 1.94,
+  "under": 1.8,
   "book": "onexbet",
-  "home": "Grenoble",
-  "away": "Sochaux",
-  "start": "2027-01-02T18:00:00Z"
+  "home": "Dundee United",
+  "away": "Celtic",
+  "start": "2026-12-30T19:45:00Z"
  },
- "FRA2|2027-01-02T18:00:00Z|Montpellier": {
-  "pt": 2.5,
-  "T": 2.787,
-  "over": 1.81,
-  "under": 2.02,
-  "book": "pinnacle",
-  "home": "Montpellier",
-  "away": "Guingamp",
-  "start": "2027-01-02T18:00:00Z"
- },
- "FRA2|2027-01-02T18:00:00Z|Rodez AF": {
-  "pt": 2.5,
-  "T": 3.101,
-  "over": 1.56,
-  "under": 2.33,
+ "SCO|2026-12-30T19:45:00Z|Rangers": {
+  "pt": 3.5,
+  "T": 3.672,
+  "over": 1.87,
+  "under": 1.87,
   "book": "onexbet",
-  "home": "Rodez AF",
-  "away": "Red Star",
-  "start": "2027-01-02T18:00:00Z"
+  "home": "Rangers",
+  "away": "Dundee FC",
+  "start": "2026-12-30T19:45:00Z"
  },
- "FRA2|2027-01-02T18:00:00Z|Stade de Reims": {
+ "SCO|2026-12-30T19:45:00Z|Kilmarnock": {
   "pt": 2.5,
-  "T": 2.928,
-  "over": 1.67,
-  "under": 2.13,
+  "T": 2.951,
+  "over": 1.65,
+  "under": 2.15,
   "book": "onexbet",
-  "home": "Stade de Reims",
-  "away": "Stade Lavallois",
-  "start": "2027-01-02T18:00:00Z"
+  "home": "Kilmarnock",
+  "away": "Falkirk F.C.",
+  "start": "2026-12-30T19:45:00Z"
  },
- "FRA2|2027-01-04T19:45:00Z|Annecy FC": {
-  "pt": 2.5,
-  "T": 3.051,
-  "over": 1.59,
-  "under": 2.27,
+ "SCO|2026-12-30T19:45:00Z|St Johnstone": {
+  "pt": 3.5,
+  "T": 3.303,
+  "over": 2.22,
+  "under": 1.61,
   "book": "onexbet",
-  "home": "Annecy FC",
-  "away": "Saint Etienne",
-  "start": "2027-01-04T19:45:00Z"
+  "home": "St Johnstone",
+  "away": "Hearts",
+  "start": "2026-12-30T19:45:00Z"
  },
- "FRA2|2027-01-04T19:45:00Z|Metz": {
+ "SCO|2026-12-30T19:45:00Z|Hibernian": {
   "pt": 2.5,
-  "T": 2.653,
-  "over": 1.93,
-  "under": 1.89,
-  "book": "pinnacle",
-  "home": "Metz",
-  "away": "Nancy",
-  "start": "2027-01-04T19:45:00Z"
+  "T": 3.018,
+  "over": 1.61,
+  "under": 2.23,
+  "book": "onexbet",
+  "home": "Hibernian",
+  "away": "St Mirren",
+  "start": "2026-12-30T19:45:00Z"
  },
  "__ver__": 2
 }

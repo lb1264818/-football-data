@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-22 01:52 UTC",
+ "fetched": "2026-12-23 01:51 UTC",
  "since": "2026-11-23",
- "today": "2026-12-22",
+ "today": "2026-12-23",
  "data_last_date": "2026-12-21",
  "rule": {
   "market": "ou2.5",
@@ -213,11 +213,11 @@
  "pending_n": 0,
  "live_odds": {
   "status": "ok",
-  "requests": 11,
-  "remaining": "9",
+  "requests": 10,
+  "remaining": "0",
   "n_sig": 0,
   "signals": [],
-  "snap_n": 140,
+  "snap_n": 149,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"
