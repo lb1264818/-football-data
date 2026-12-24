@@ -1,7 +1,7 @@
 {
- "fetched": "2026-12-23 01:51 UTC",
+ "fetched": "2026-12-24 01:51 UTC",
  "since": "2026-11-23",
- "today": "2026-12-23",
+ "today": "2026-12-24",
  "data_last_date": "2026-12-21",
  "rule": {
   "market": "ou2.5",
@@ -212,13 +212,10 @@
  "today_signals": [],
  "pending_n": 0,
  "live_odds": {
-  "status": "ok",
-  "requests": 10,
-  "remaining": "0",
-  "n_sig": 0,
-  "signals": [],
-  "snap_n": 149,
-  "note": "first run only builds snapshot, dT available from second run"
+  "status": "auth-or-network-fail",
+  "requests": 0,
+  "remaining": null,
+  "note": "every odds request failed: check ODDS_KEY value and sport keys"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"
 }
