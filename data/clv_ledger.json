@@ -1,6 +1,6 @@
 {
  "since": "2026-11-23",
- "updated": "2026-12-24 01:51 UTC",
+ "updated": "2026-12-25 07:14 UTC",
  "entries": {
   "EPL|2026-08-22|Hull|Man United": {
    "lg": "EPL",
@@ -24839,6 +24839,50 @@
    "won": true,
    "units": 0.53,
    "clv_pct": 0.42
+  },
+  "POR|2026-12-22|Sp Braga|Academico Viseu": {
+   "lg": "POR",
+   "d": "2026-12-22",
+   "h": "Sp Braga",
+   "a": "Academico Viseu",
+   "dT": 0.1792,
+   "pick": "OVER",
+   "odds": 1.65,
+   "fair_close": 0.6106870229007634,
+   "closing_line": 3.155,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-25",
+   "ft": [
+    3,
+    2
+   ],
+   "tot": 5,
+   "won": true,
+   "units": 0.65,
+   "clv_pct": 0.76
+  },
+  "POR|2026-12-22|Sp Lisbon|Estoril": {
+   "lg": "POR",
+   "d": "2026-12-22",
+   "h": "Sp Lisbon",
+   "a": "Estoril",
+   "dT": -0.2293,
+   "pick": "UNDER",
+   "odds": 3.1,
+   "fair_close": 0.6521739130434782,
+   "closing_line": 3.358,
+   "tier": "trade",
+   "phase": "live",
+   "logged": "2026-12-25",
+   "ft": [
+    3,
+    1
+   ],
+   "tot": 4,
+   "won": false,
+   "units": -1.0,
+   "clv_pct": 7.83
   }
  }
 }

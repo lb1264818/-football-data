@@ -1,32 +1,32 @@
 {
- "fetched": "2026-12-24 01:51 UTC",
+ "fetched": "2026-12-25 07:14 UTC",
  "since": "2026-11-23",
- "today": "2026-12-24",
- "data_last_date": "2026-12-21",
+ "today": "2026-12-25",
+ "data_last_date": "2026-12-22",
  "rule": {
   "market": "ou2.5",
   "sig": 0.06,
   "desc": "bet only when total-goals T moves >=0.06 toward one side, follow the move"
  },
  "all": {
-  "n": 1129,
-  "hit": 0.5554,
-  "units": 45.51,
-  "roi": 0.0403,
-  "z_roi": 1.37,
-  "clv_mean": 1.91,
-  "clv_pos": 0.5527,
-  "z_clv": 13.58
+  "n": 1131,
+  "hit": 0.5553,
+  "units": 45.16,
+  "roi": 0.0399,
+  "z_roi": 1.36,
+  "clv_mean": 1.92,
+  "clv_pos": 0.5535,
+  "z_clv": 13.63
  },
  "live": {
-  "n": 289,
-  "hit": 0.526,
-  "units": 1.94,
-  "roi": 0.0067,
-  "z_roi": 0.11,
-  "clv_mean": 1.71,
-  "clv_pos": 0.5156,
-  "z_clv": 6.34
+  "n": 291,
+  "hit": 0.5258,
+  "units": 1.59,
+  "roi": 0.0055,
+  "z_roi": 0.09,
+  "clv_mean": 1.72,
+  "clv_pos": 0.5189,
+  "z_clv": 6.43
  },
  "hist": {
   "n": 840,
@@ -39,14 +39,14 @@
   "z_clv": 12.02
  },
  "trade": {
-  "n": 515,
-  "hit": 0.6,
-  "units": 51.93,
-  "roi": 0.1008,
-  "z_roi": 2.39,
+  "n": 517,
+  "hit": 0.5996,
+  "units": 51.58,
+  "roi": 0.0998,
+  "z_roi": 2.37,
   "clv_mean": 5.08,
-  "clv_pos": 0.9068,
-  "z_clv": 21.79
+  "clv_pos": 0.9072,
+  "z_clv": 21.84
  },
  "watch": {
   "n": 614,
@@ -87,14 +87,14 @@
   },
   {
    "band": "0.15~9.99",
-   "n": 515,
-   "hit": 0.6,
-   "units": 51.93,
-   "roi": 0.1008,
-   "z_roi": 2.39,
+   "n": 517,
+   "hit": 0.5996,
+   "units": 51.58,
+   "roi": 0.0998,
+   "z_roi": 2.37,
    "clv_mean": 5.08,
-   "clv_pos": 0.9068,
-   "z_clv": 21.79
+   "clv_pos": 0.9072,
+   "z_clv": 21.84
   }
  ],
  "by_league": {
@@ -189,14 +189,14 @@
    "z_clv": 5.11
   },
   "POR": {
-   "n": 87,
-   "hit": 0.5517,
-   "units": -2.08,
-   "roi": -0.0239,
-   "z_roi": -0.25,
-   "clv_mean": 1.47,
-   "clv_pos": 0.5862,
-   "z_clv": 3.78
+   "n": 89,
+   "hit": 0.5506,
+   "units": -2.43,
+   "roi": -0.0273,
+   "z_roi": -0.28,
+   "clv_mean": 1.54,
+   "clv_pos": 0.5955,
+   "z_clv": 3.97
   },
   "SCO": {
    "n": 72,
