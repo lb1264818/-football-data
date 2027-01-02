@@ -1,7 +1,7 @@
 {
- "fetched": "2027-01-01 07:48 UTC",
+ "fetched": "2027-01-02 07:23 UTC",
  "since": "2026-11-23",
- "today": "2027-01-01",
+ "today": "2027-01-02",
  "data_last_date": "2026-12-30",
  "rule": {
   "market": "ou2.5",
@@ -214,10 +214,83 @@
  "live_odds": {
   "status": "ok",
   "requests": 11,
-  "remaining": "489",
-  "n_sig": 0,
-  "signals": [],
-  "snap_n": 144,
+  "remaining": "464",
+  "n_sig": 6,
+  "signals": [
+   {
+    "lg": "EPL",
+    "h": "Brentford",
+    "a": "Crystal Palace",
+    "start": "2027-01-02T15:00:00Z",
+    "dT": -0.186,
+    "pick": "UNDER",
+    "line": 2.5,
+    "odds": 2.33,
+    "book": "onexbet",
+    "hours_to_ko": 7.6
+   },
+   {
+    "lg": "EPL",
+    "h": "Sunderland",
+    "a": "Hull City",
+    "start": "2027-01-02T15:00:00Z",
+    "dT": -0.1654,
+    "pick": "UNDER",
+    "line": 2.5,
+    "odds": 1.59,
+    "book": "onexbet",
+    "hours_to_ko": 7.6
+   },
+   {
+    "lg": "EPL",
+    "h": "Manchester City",
+    "a": "Tottenham Hotspur",
+    "start": "2027-01-03T16:30:00Z",
+    "dT": -0.184,
+    "pick": "UNDER",
+    "line": 2.5,
+    "odds": 2.4,
+    "book": "onexbet",
+    "hours_to_ko": 33.1
+   },
+   {
+    "lg": "ITA",
+    "h": "Fiorentina",
+    "a": "Lazio",
+    "start": "2027-01-02T14:00:00Z",
+    "dT": 0.1753,
+    "pick": "OVER",
+    "line": 3.5,
+    "odds": 2.41,
+    "book": "onexbet",
+    "hours_to_ko": 6.6
+   },
+   {
+    "lg": "ITA",
+    "h": "AS Roma",
+    "a": "Frosinone",
+    "start": "2027-01-02T17:00:00Z",
+    "dT": 0.2339,
+    "pick": "OVER",
+    "line": 4.5,
+    "odds": 2.12,
+    "book": "onexbet",
+    "hours_to_ko": 9.6
+   },
+   {
+    "lg": "FRA1",
+    "h": "Troyes",
+    "a": "Rennes",
+    "start": "2027-01-02T20:00:00Z",
+    "dT": 0.1835,
+    "pick": "OVER",
+    "line": 3.5,
+    "odds": 2.38,
+    "book": "onexbet",
+    "hours_to_ko": 12.6
+   }
+  ],
+  "snap_n": 131,
   "note": "first run only builds snapshot, dT available from second run"
  },
  "note": "hist = backfill validation, live = forward tracking after go-live; never mixed"
